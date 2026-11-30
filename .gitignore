@@ -23,3 +23,5 @@ data-rebuilt*/
 wheelhouse/
 .env
 .env.*
+.idea/
+.vscode/
