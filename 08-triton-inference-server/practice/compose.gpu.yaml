@@ -1,0 +1,11 @@
+services:
+  triton:
+    gpus: all
+    volumes:
+      - ./gpu-models:/gpu-models:ro
+    command:
+      - tritonserver
+      - --model-repository=/models
+      - --model-repository=/gpu-models
+      - --model-config-name=gpu
+      - --disable-auto-complete-config

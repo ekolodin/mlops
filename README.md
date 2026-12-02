@@ -22,6 +22,7 @@ Python, Git и основами машинного обучения.
 | 05  | [Автоматизация и масштабирование ML-процессов](05-automation-scaling/README.md)  | [Слайды](05-automation-scaling/slides/slides.pdf) · [Практика: Docker и Airflow](05-automation-scaling/practice/README.md)                                                                                  |
 | 06  | NVIDIA GPU и CUDA | [Слайды](06-nvidia-cuda/slides/slides.pdf) |
 | 07  | Интеграция и оптимизация с ONNX и TensorRT | [Слайды](07-onnx-tensorrt/slides/slides.pdf) |
+| 08 | NVIDIA Triton Inference Server | [Слайды](08-triton-inference-server/slides/slides.pdf) · [Практика](08-triton-inference-server/practice/README.md) |
 
 
 Дальнейшие темы будут добавляться постепенно.

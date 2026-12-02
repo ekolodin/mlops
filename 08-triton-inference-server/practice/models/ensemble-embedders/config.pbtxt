@@ -1,0 +1,21 @@
+name: "ensemble-embedders"
+platform: "ensemble"
+max_batch_size: 0
+input [{ name: "IMAGE_B64" data_type: TYPE_STRING dims: [1] }]
+output [{ name: "EMBEDDING_ONNX" data_type: TYPE_FP32 dims: [1, 768] }]
+ensemble_scheduling {
+  step [
+    {
+      model_name: "image-processor"
+      model_version: 1
+      input_map  { key: "IMAGE_B64" value: "IMAGE_B64" }
+      output_map { key: "PREPROCESSED_IMAGE" value: "pixels" }
+    },
+    {
+      model_name: "embedder-onnx"
+      model_version: 1
+      input_map  { key: "pixel_values" value: "pixels" }
+      output_map { key: "image_embeds" value: "EMBEDDING_ONNX" }
+    }
+  ]
+}

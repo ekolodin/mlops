@@ -1,0 +1,8 @@
+name: "embedder-onnx"
+platform: "onnxruntime_onnx"
+default_model_filename: "vision_model.onnx"
+max_batch_size: 4
+input [{ name: "pixel_values" data_type: TYPE_FP32 dims: [3, 256, 256] }]
+output [{ name: "image_embeds" data_type: TYPE_FP32 dims: [768] }]
+instance_group [{ kind: KIND_CPU count: 1 }]
+parameters { key: "intra_op_thread_count" value: { string_value: "2" } }

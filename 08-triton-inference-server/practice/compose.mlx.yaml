@@ -1,0 +1,10 @@
+services:
+  triton:
+    volumes:
+      - ./mlx-models:/mlx-models:ro
+    command:
+      - tritonserver
+      - --model-repository=/models
+      - --model-repository=/mlx-models
+      - --model-config-name=mlx
+      - --disable-auto-complete-config
