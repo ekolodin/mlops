@@ -1,0 +1,20 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+ERROR:    Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 654, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+               ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/app/service.py", line 32, in lifespan
+    app.state.runner = ModelRunner()
+                       ~~~~~~~~~~~^^
+  File "/app/model.py", line 73, in __init__
+    manifest = verify_model(model_dir)
+  File "/app/model.py", line 55, in verify_model
+    raise FileNotFoundError(f"Model files missing in {model_dir}")
+FileNotFoundError: Model files missing in /models
+
+ERROR:    Application startup failed. Exiting.
+exit code: 3
