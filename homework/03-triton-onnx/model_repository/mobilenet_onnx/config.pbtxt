@@ -1,0 +1,14 @@
+name: "mobilenet_onnx"
+platform: "onnxruntime_onnx"
+max_batch_size: 1
+input [
+  { name: "PIXELS" data_type: TYPE_FP32 dims: [ 3, 224, 224 ] }
+]
+output [
+  { name: "EMBEDDING" data_type: TYPE_FP32 dims: [ 1024 ] }
+]
+instance_group [
+  { kind: KIND_CPU count: 4 }
+]
+parameters: { key: "intra_op_thread_count" value: { string_value: "1" } }
+parameters: { key: "inter_op_thread_count" value: { string_value: "1" } }
