@@ -13,31 +13,32 @@ def load_encoder():
     )
     return model.eval()
 
-model = load_encoder()
-pixels = torch.randn(2, 3, 224, 224)
-with torch.inference_mode():
-    embeddings = model(pixels)
-
-print("Форма эмбеддингов:", tuple(embeddings.shape))
-
-torch.onnx.export(
-    model,
-    (pixels,),
-    "encoder.onnx",
-    input_names=["PIXELS"],
-    output_names=["EMBEDDING"],
-    dynamo=True,
-    dynamic_shapes=({0: torch.export.Dim("batch", min=1, max=512)},),
-    external_data=False,
-)
-
-session = ort.InferenceSession("encoder.onnx", providers=["CPUExecutionProvider"])
-torch.manual_seed(42)
-
-for batch_size in (1, 4):
-    pixels = torch.randn(batch_size, 3, 224, 224)
+if __name__ == "__main__":
+    model = load_encoder()
+    pixels = torch.randn(2, 3, 224, 224)
     with torch.inference_mode():
-        reference = model(pixels).cpu().numpy()
+        embeddings = model(pixels)
 
-    max_error = check_export(session, {"PIXELS": pixels.numpy()}, reference)
-    print(f"B={batch_size}: максимальная абсолютная ошибка = {max_error:.2e}")
+    print("Форма эмбеддингов:", tuple(embeddings.shape))
+
+    torch.onnx.export(
+        model,
+        (pixels,),
+        "encoder.onnx",
+        input_names=["PIXELS"],
+        output_names=["EMBEDDING"],
+        dynamo=True,
+        dynamic_shapes=({0: torch.export.Dim("batch", min=1, max=512)},),
+        external_data=False,
+    )
+
+    session = ort.InferenceSession("encoder.onnx", providers=["CPUExecutionProvider"])
+    torch.manual_seed(42)
+
+    for batch_size in (1, 4):
+        pixels = torch.randn(batch_size, 3, 224, 224)
+        with torch.inference_mode():
+            reference = model(pixels).cpu().numpy()
+
+        max_error = check_export(session, {"PIXELS": pixels.numpy()}, reference)
+        print(f"B={batch_size}: максимальная абсолютная ошибка = {max_error:.2e}")
