@@ -1,0 +1,3 @@
+# Образу нужен только Dockerfile: model_repository монтируется томом при запуске.
+*
+!Dockerfile
