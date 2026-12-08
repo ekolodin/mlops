@@ -1,3 +1,26 @@
+# ДЗ-3. Модель в ONNX и NVIDIA Triton
+
+## Окружение и воспроизведение
+
+Экспорт модели, оценка FLOP и локальная проверка эмбеддингов выполнены
+на macOS с Python 3.13.5. Команды запускаются из `homework/03-triton-onnx`.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install \
+  torch==2.15.0 torchvision==0.29.2 timm==1.0.31 \
+  numpy==2.5.5 onnx==1.23.2 onnxscript==0.7.2 \
+  onnxruntime==1.32.0 ultralytics-thop==2.2.5 Pillow==13.0.0
+```
+
+При первом запуске `python export.py` библиотека `timm` загружает веса
+MobileNetV3 Small с Hugging Face по ревизии, указанной в разделе об экспорте.
+
+Сервис запущен на CPU в Docker Desktop. Базовый образ —
+`nvcr.io/nvidia/tritonserver:25.08-py3`, версия Triton Server — `2.60.0`.
+Для предобработки в контейнере установлены `numpy==1.26.4` и `Pillow==11.3.0`.
+
 ## Экспорт MobileNetV3 Small в ONNX
 
 Модель `timm/mobilenetv3_small_100.lamb_in1k`, ревизия `76b303ec28c466e9df37f4745dfb7aef20ab87ae`.
