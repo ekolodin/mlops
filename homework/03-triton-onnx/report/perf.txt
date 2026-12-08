@@ -1,0 +1,70 @@
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 5000 msec
+  Latency limit: 0 msec
+  Concurrency limit: 4 concurrent requests
+  Using synchronous calls for inference
+
+Request concurrency: 1
+  Client:
+    Request count: 2416
+    Throughput: 134.175 infer/sec
+    p50 latency: 7324 usec
+    p90 latency: 7883 usec
+    p95 latency: 8106 usec
+    p99 latency: 8901 usec
+    Avg HTTP time: 7439 usec (send/recv 46 usec + response wait 7393 usec)
+  Server:
+    Inference count: 2416
+    Execution count: 2416
+    Successful request count: 2416
+    Avg request latency: 7199 usec (overhead 36 usec + queue 59 usec + compute 7104 usec)
+
+  Composing models:
+  encoder, version: 1
+      Inference count: 2416
+      Execution count: 2416
+      Successful request count: 2416
+      Avg request latency: 6877 usec (overhead 36 usec + queue 30 usec + compute input 8 usec + compute infer 6792 usec + compute output 10 usec)
+
+  preprocess, version: 1
+      Inference count: 2417
+      Execution count: 2417
+      Successful request count: 2417
+      Avg request latency: 324 usec (overhead 2 usec + queue 29 usec + compute input 15 usec + compute infer 245 usec + compute output 32 usec)
+
+Request concurrency: 4
+  Client:
+    Request count: 2637
+    Throughput: 146.454 infer/sec
+    p50 latency: 27039 usec
+    p90 latency: 28093 usec
+    p95 latency: 28653 usec
+    p99 latency: 31111 usec
+    Avg HTTP time: 27279 usec (send/recv 50 usec + response wait 27229 usec)
+  Server:
+    Inference count: 2637
+    Execution count: 2637
+    Successful request count: 2637
+    Avg request latency: 27021 usec (overhead 43 usec + queue 19920 usec + compute 7058 usec)
+
+  Composing models:
+  encoder, version: 1
+      Inference count: 2637
+      Execution count: 2637
+      Successful request count: 2637
+      Avg request latency: 26703 usec (overhead 37 usec + queue 19888 usec + compute input 6 usec + compute infer 6761 usec + compute output 10 usec)
+
+  preprocess, version: 1
+      Inference count: 2640
+      Execution count: 2640
+      Successful request count: 2640
+      Avg request latency: 314 usec (overhead 2 usec + queue 32 usec + compute input 16 usec + compute infer 237 usec + compute output 27 usec)
+
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 1, throughput: 134.175 infer/sec, latency 8106 usec
+Concurrency: 4, throughput: 146.454 infer/sec, latency 28653 usec
