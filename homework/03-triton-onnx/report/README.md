@@ -87,3 +87,39 @@ THOP оценил энкодер при B=1 на входе FP32 формы `(1,
 и на них приходится лишь 544 из 49 696 байт. Поэтому интенсивность растёт
 с 1,10 до 2,64 FLOP/байт. Даже при B=512 она ниже порога A10, поэтому
 по модели Roofline слой ограничен пропускной способностью памяти.
+
+## Запуск и проверка ансамбля Triton
+
+Использован NVIDIA Triton 25.08, версия сервера 2.60.0.
+Клиент отправляет JPEG как строку Base64. Модель `preprocess` преобразует
+изображение в тензор `PIXELS`, а `encoder` возвращает вектор из 1024 признаков.
+Оба компонента выполняются на CPU и доступны одним вызовом модели `ensemble`.
+
+Команды запуска из каталога `homework/03-triton-onnx` после экспорта модели:
+
+```bash
+mkdir -p model_repository/encoder/1
+cp encoder.onnx model_repository/encoder/1/model.onnx
+docker build -t hw03-triton:local .
+docker run --name hw03-triton \
+  -p 127.0.0.1:8000:8000 \
+  -v "$PWD/model_repository:/models:ro" \
+  hw03-triton:local \
+  tritonserver --model-repository=/models
+```
+
+После запуска `preprocess`, `encoder` и `ensemble` версии 1 получили статус `READY`.
+Проверки выполнены во втором терминале из того же каталога:
+
+```bash
+curl -sS -o /dev/null -w 'HTTP %{http_code}\n' http://127.0.0.1:8000/v2/models/ensemble/ready
+.venv/bin/python sanity_check.py
+```
+
+Проверка готовности вернула `HTTP 200`. Для контрольного файла `sample.jpg`
+размером 320 × 240 пикселей ответ ансамбля сравнили с независимой локальной
+предобработкой через `timm` и вычислением эмбеддинга через ONNX Runtime.
+
+| Форма ответа | Максимальная абсолютная ошибка | Допуски | Результат |
+|---|---:|---|---|
+| `(1, 1024)` | `3.81e-06` | `rtol=1e-3`, `atol=1e-4` | Проверка прошла |
