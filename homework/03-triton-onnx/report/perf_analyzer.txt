@@ -1,0 +1,66 @@
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 5000 msec
+  Latency limit: 0 msec
+  Concurrency limit: 4 concurrent requests
+  Using synchronous calls for inference
+
+Request concurrency: 1
+  Client: 
+    Request count: 1710
+    Throughput: 94.9053 infer/sec
+    p50 latency: 10219 usec
+    p90 latency: 11476 usec
+    p95 latency: 12275 usec
+    p99 latency: 14805 usec
+    Avg HTTP time: 10479 usec (send/recv 99 usec + response wait 10380 usec)
+  Server: 
+    Inference count: 1710
+    Execution count: 1710
+    Successful request count: 1710
+    Avg request latency: 10058 usec (overhead 203 usec + queue 108 usec + compute 9747 usec)
+
+  Composing models: 
+  image_preprocessor, version: 1
+      Inference count: 1711
+      Execution count: 1711
+      Successful request count: 1711
+      Avg request latency: 7526 usec (overhead 2 usec + queue 36 usec + compute input 39 usec + compute infer 7336 usec + compute output 112 usec)
+  mobilenetv3_onnx, version: 1
+      Inference count: 1710
+      Execution count: 1710
+      Successful request count: 1710
+      Avg request latency: 2435 usec (overhead 104 usec + queue 72 usec + compute input 19 usec + compute infer 2215 usec + compute output 24 usec)
+Request concurrency: 4
+  Client: 
+    Request count: 1766
+    Throughput: 98.0037 infer/sec
+    p50 latency: 40647 usec
+    p90 latency: 48198 usec
+    p95 latency: 50492 usec
+    p99 latency: 57754 usec
+    Avg HTTP time: 40753 usec (send/recv 97 usec + response wait 40656 usec)
+  Server: 
+    Inference count: 1766
+    Execution count: 1766
+    Successful request count: 1766
+    Avg request latency: 40402 usec (overhead 281 usec + queue 27380 usec + compute 12741 usec)
+
+  Composing models: 
+  image_preprocessor, version: 1
+      Inference count: 1766
+      Execution count: 1766
+      Successful request count: 1766
+      Avg request latency: 37252 usec (overhead 3 usec + queue 27093 usec + compute input 35 usec + compute infer 9988 usec + compute output 132 usec)
+  mobilenetv3_onnx, version: 1
+      Inference count: 1766
+      Execution count: 1766
+      Successful request count: 1766
+      Avg request latency: 3077 usec (overhead 205 usec + queue 287 usec + compute input 20 usec + compute infer 2537 usec + compute output 27 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 1, throughput: 94.9053 infer/sec, latency 12275 usec
+Concurrency: 4, throughput: 98.0037 infer/sec, latency 50492 usec
