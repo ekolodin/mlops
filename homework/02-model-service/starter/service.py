@@ -7,8 +7,13 @@ import grpc
 import predict_pb2_grpc
 import uvicorn
 from fastapi import FastAPI
-from model import MAX_IMAGE_BYTES, ModelRunner
+from model import MAX_IMAGE_BYTES, ModelRunner, CaptionInput
 from pydantic import BaseModel, ConfigDict, Field
+
+import base64
+from fastapi import HTTPException
+import predict_pb2
+from concurrent import futures
 
 
 class HttpCaptionInput(BaseModel):
@@ -32,14 +37,29 @@ app = FastAPI(lifespan=lifespan)
 
 @app.get("/health")
 def health():
-    """Верните готовность сервиса и версию модели, загруженной при старте."""
-    raise NotImplementedError("Верните готовность и версию загруженной модели")
-
+    return {
+        "ready": True,
+        "model_version": app.state.runner.model_version
+    }
 
 @app.post("/predict")
 def predict_http(request: HttpCaptionInput):
-    """Примите картинку в base64 и верните результат модели. Ошибка входных данных даёт HTTP 422."""
-    raise NotImplementedError("Преобразуйте HTTP-запрос, вызовите модель и верните ответ")
+    try:
+        image_bytes = base64.b64decode(
+            request.image_base64, validate=True
+        )
+        caption_input = CaptionInput(
+            image=image_bytes,
+            max_new_tokens=request.max_new_tokens
+        )
+    except ValueError as error:
+        raise HTTPException(
+            status_code=422, detail=str(error)
+        ) from error
+
+    return app.state.runner.predict(
+        caption_input, protocol="http"
+    )
 
 
 class Predictor(predict_pb2_grpc.PredictorServicer):
@@ -49,14 +69,32 @@ class Predictor(predict_pb2_grpc.PredictorServicer):
         self.runner = runner
 
     def Predict(self, request, context):
-        """Возвращает PredictionResponse; неверный ввод отклоняет со статусом INVALID_ARGUMENT."""
-        # Отсутствующий лимит и переданный 0 имеют разный смысл для модели.
-        context.abort(grpc.StatusCode.UNIMPLEMENTED, "Реализуйте Predict")
+        try:
+            caption_input = CaptionInput(
+                image=request.image,
+                max_new_tokens=(
+                    request.max_new_tokens
+                    if request.HasField("max_new_tokens")
+                    else None
+                )
+            )
+        except ValueError as error:
+            context.abort(
+                grpc.StatusCode.INVALID_ARGUMENT, str(error)
+            )
+
+        result = self.runner.predict(caption_input, protocol="grpc")
+        return predict_pb2.PredictionResponse(**result)
 
 
 def build_grpc_server(runner):
-    """Верните сервер с зарегистрированным Predictor. Порт выбирает вызывающий код."""
-    raise NotImplementedError("Создайте gRPC-сервер и зарегистрируйте Predictor")
+    server = grpc.server(
+        futures.ThreadPoolExecutor(max_workers=4)
+    )
+    predict_pb2_grpc.add_PredictorServicer_to_server(
+        Predictor(runner), server
+    )
+    return server
 
 
 def serve_grpc():
