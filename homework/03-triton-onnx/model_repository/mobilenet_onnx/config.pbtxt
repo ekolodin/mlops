@@ -1,0 +1,28 @@
+name: "mobilenet_onnx"
+backend: "onnxruntime"
+max_batch_size: 8
+
+input [
+  {
+    name: "PIXELS"
+    data_type: TYPE_FP32
+    dims: [ 3, 224, 224 ]
+  }
+]
+output [
+  {
+    name: "EMBEDDING"
+    data_type: TYPE_FP32
+    dims: [ 1024 ]
+  }
+]
+
+instance_group [
+  {
+    kind: KIND_CPU
+    count: 1
+  }
+]
+
+# Одновременные запросы могут склеиваться в один батч до max_batch_size.
+dynamic_batching { }
