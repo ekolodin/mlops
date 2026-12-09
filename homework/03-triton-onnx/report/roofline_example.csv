@@ -1,0 +1,5 @@
+﻿layer,input_shape_per_sample,output_shape_per_sample,batch_size,flops,traffic_bytes,flop_per_byte,a10_bound
+backbone.conv_head,"(576, 1, 1)","(1024, 1, 1)",4,4718592,2384896,1.978532,память
+backbone.conv_head,"(576, 1, 1)","(1024, 1, 1)",32,37748736,2564096,14.722045,память
+backbone.conv_head,"(576, 1, 1)","(1024, 1, 1)",128,150994944,3178496,47.505155,память
+backbone.conv_head,"(576, 1, 1)","(1024, 1, 1)",512,603979776,5636096,107.162791,вычисления
