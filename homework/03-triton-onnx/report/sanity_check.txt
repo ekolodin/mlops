@@ -1,0 +1,6 @@
+Ready: HTTP 200
+Warmup: 5 requests
+Preprocessing vs timm: shape=(1, 3, 224, 224), max_abs_error=0.000000e+00
+Triton B=1 vs local ORT: shape=(1, 1024), max_abs_error=0.000000e+00
+Triton B=4 vs local ORT: shape=(4, 1024), max_abs_error=0.000000e+00
+Invalid JPEG: HTTP 400, in ensemble 'image_embedding', Invalid base64 JPEG: cannot identify image file <_io.BytesIO object at 0x7f815a0e9a30>

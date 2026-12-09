@@ -1,0 +1,25 @@
+services:
+  triton:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    shm_size: 128m
+    volumes:
+      - type: bind
+        source: ./artifacts/model.onnx
+        target: /models/mobilenetv3_onnx/1/model.onnx
+        read_only: true
+        bind:
+          create_host_path: false
+      - ./inputs.json:/inputs.json:ro
+      - ./report:/report
+    command:
+      - tritonserver
+      - --model-repository=/models
+      - --disable-auto-complete-config
+      - --allow-gpu-metrics=false
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://localhost:8000/v2/models/image_embedding/ready"]
+      interval: 3s
+      timeout: 2s
+      retries: 30
