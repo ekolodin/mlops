@@ -23,7 +23,7 @@ Python, Git и основами машинного обучения.
 | 06  | NVIDIA GPU и CUDA | [Слайды](06-nvidia-cuda/slides/slides.pdf) |
 | 07  | Интеграция и оптимизация с ONNX и TensorRT | [Слайды](07-onnx-tensorrt/slides/slides.pdf) |
 | 08 | NVIDIA Triton Inference Server | [Слайды](08-triton-inference-server/slides/slides.pdf) · [Практика](08-triton-inference-server/practice/README.md) |
-| 09 | Приближённый поиск соседей | [Слайды](09-ann/slides/slides.pdf) |
+| 09 | Приближённый поиск соседей | [Слайды](09-ann/slides/slides.pdf) · [Практика](09-ann/practice/README.md) |
 
 
 Дальнейшие темы будут добавляться постепенно.
