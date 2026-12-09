@@ -9,7 +9,7 @@ from io import BytesIO
 from pathlib import Path
 from uuid import uuid4
 
-from PIL import Image, ImageOps, UnidentifiedImageError
+from PIL import Image, ImageOps
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 MAX_IMAGE_BYTES = 1_048_576
@@ -38,7 +38,7 @@ class CaptionInput(BaseModel):
             # verify() проверяет структуру файла; для чтения пикселей откроем его заново.
             with Image.open(BytesIO(value)) as image:
                 image.load()
-        except (UnidentifiedImageError, OSError, Image.DecompressionBombError) as error:
+        except (OSError, SyntaxError, Image.DecompressionBombError) as error:
             raise ValueError("Invalid image bytes") from error
         return value
 
