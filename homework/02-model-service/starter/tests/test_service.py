@@ -2,11 +2,13 @@
 
 import base64
 import hashlib
+from io import BytesIO
 
 import grpc
 import pytest
 from fastapi.testclient import TestClient
 from model import DEFAULT_ASSETS
+from PIL import Image
 
 
 class RecordingRunner:
@@ -147,3 +149,26 @@ def test_http_prediction(http, tokens):
 def test_http_invalid_image(http, text):
     client, _ = http
     assert client.post("/predict", json={"image_base64": text}).status_code == 422
+
+
+def test_http_accepts_image_at_pixel_limit(http):
+    client, runner = http
+    buffer = BytesIO()
+    Image.new("RGB", (1024, 1024)).save(buffer, format="PNG")
+    image = buffer.getvalue()
+    encoded = base64.b64encode(image).decode("ascii")
+
+    response = client.post("/predict", json={"image_base64": encoded})
+
+    assert response.status_code == 200
+    assert runner.last_request.image == image
+
+
+def test_http_rejects_bad_base64_with_valid_image(http):
+    client, _ = http
+    image = (DEFAULT_ASSETS / "images/cats.jpg").read_bytes()
+    encoded = base64.b64encode(image).decode("ascii")
+
+    response = client.post("/predict", json={"image_base64": "!" + encoded})
+
+    assert response.status_code == 422
