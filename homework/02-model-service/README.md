@@ -157,6 +157,61 @@
 
 На защите объясните, как передаётся изображение, чем отсутствие лимита отличается от нуля и почему для весов и журнала выбраны разные способы хранения.
 
+## Проверка решения
+
+Команды из разделов выше запускаются из `homework/02-model-service/starter`. В `tests/test_caption_input.py` добавлены два теста.
+
+- `test_png_at_pixel_limit_is_accepted` выявляет ошибку в верхней границе размера. PNG размером 1024 × 1024 пикселей должен пройти проверку с сохранением исходных байтов.
+- `test_valid_gif_is_rejected` выявляет пропуск проверки формата. Даже исправный GIF должен быть отклонён.
+
+После прогона `check.py` эти команды найдут запись gRPC в общем журнале. Запускайте их из `starter/`.
+
+```bash
+request_id=$(bash run_tools.sh python -c 'import json; from pathlib import Path; print(next(row["request_id"] for row in json.loads(Path("state/responses.json").read_text()) if row["protocol"] == "grpc"))')
+docker exec hw2-http cat /logs/requests.jsonl | grep -F "$request_id"
+```
+
+Повторите вторую команду после замены `hw2-http` с тем же томом `hw2-logs`.
+
+### Результаты запуска
+
+Проверки выполнялись в Docker Desktop с Linux-контейнерами на CPU.
+
+```text
+9 passed in 60.76s (0:01:00)
+28 passed, 1 warning in 49.07s
+```
+
+Предупреждение выданного теста связано с использованием `httpx` в `Starlette TestClient`.
+
+#### Вывод клиента
+
+```text
+cats-default: In this image we can see two cats on the couch.
+bee-24: In this image there are flowers and plants.
+candy-24: In this image we can see a hand with some objects on it.
+cats-one-token: In
+OK: 4 captions × Python/HTTP/gRPC; 6 shared invalid inputs + invalid HTTP base64
+```
+
+#### Проверки хранения
+
+Запись в каталог модели и запуск без весов завершились с ожидаемыми ошибками.
+
+```text
+OSError: [Errno 30] Read-only file system: '/models/write-probe'
+FileNotFoundError: Model files missing in /models
+```
+
+Из HTTP-контейнера прочитали одну и ту же запись gRPC до и после его замены.
+
+```text
+до    {"time": 1796904903.1842778, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "6d5b9df33f0a48b9abea364a686a47cf", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+после {"time": 1796904903.1842778, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "6d5b9df33f0a48b9abea364a686a47cf", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+```
+
+Решение подготовлено с помощью Codex, который выполнил описанные проверки в Docker.
+
 ## Источники
 
 - [gRPC на Python: от файла .proto до работающего сервера](https://grpc.io/docs/languages/python/basics/).
