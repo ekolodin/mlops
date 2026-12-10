@@ -1,0 +1,25 @@
+name: "preprocess"
+backend: "python"
+max_batch_size: 8
+
+input [
+  {
+    name: "IMAGE_B64"
+    data_type: TYPE_STRING
+    dims: [ 1 ]
+  }
+]
+output [
+  {
+    name: "PIXELS"
+    data_type: TYPE_FP32
+    dims: [ 3, 224, 224 ]
+  }
+]
+
+instance_group [
+  {
+    kind: KIND_CPU
+    count: 1
+  }
+]
