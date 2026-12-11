@@ -25,3 +25,8 @@ wheelhouse/
 .env.*
 .idea/
 .vscode/
+
+.cache/
+/homework/03-triton-onnx/model_repository/encoder/1/*.onnx*
+/homework/03-triton-onnx/GUIDE.md
+/homework/03-triton-onnx/export.ipynb

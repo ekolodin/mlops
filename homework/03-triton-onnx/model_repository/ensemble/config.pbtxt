@@ -1,0 +1,15 @@
+name: "ensemble"
+platform: "ensemble"
+max_batch_size: 4
+input [{ name: "JPEG_BASE64" data_type: TYPE_STRING dims: [1] }]
+output [{ name: "EMBEDDING" data_type: TYPE_FP32 dims: [1024] }]
+ensemble_scheduling {
+  step [
+    { model_name: "preprocess" model_version: 1
+      input_map { key: "JPEG_BASE64" value: "JPEG_BASE64" }
+      output_map { key: "PIXELS" value: "pixels" } },
+    { model_name: "encoder" model_version: 1
+      input_map { key: "PIXELS" value: "pixels" }
+      output_map { key: "EMBEDDING" value: "EMBEDDING" } }
+  ]
+}

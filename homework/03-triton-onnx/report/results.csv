@@ -1,0 +1,3 @@
+Concurrency,Inferences/Second,Client Send,Network+Server Send/Recv,Server Queue,Server Compute Input,Server Compute Infer,Server Compute Output,Client Recv,p50 latency,p90 latency,p95 latency,p99 latency
+1,73.1672,36,0,0,22,13199,1015,1,13220,15368,18383,20306
+4,99.5011,42,23034,0,27,16837,192,2,39439,45159,47287,52965
