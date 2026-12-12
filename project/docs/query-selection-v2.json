@@ -1,0 +1,168 @@
+﻿{
+    "schema_version":  1,
+    "base_queries_sha256":  "2bad8749d867bcf8e91b399a9237b161b3e55a882d187158d361520c26690993",
+    "candidates_sha256":  "8757aaccdeea5d9bb405230fe2dce7dd51e5969de906a3cecd40e90717070f53",
+    "replacements":  [
+                         {
+                             "category_id":  2,
+                             "query":  {
+                                           "image_id":  7429,
+                                           "product_id":  1169,
+                                           "category_id":  2,
+                                           "path":  "cabinet_final/171869275357_2.JPG",
+                                           "original_split":  "train",
+                                           "sha256":  "d31f3ef12894a3174361852c9d46a9c8912523be28d59bc06b4e46da743b6fb6",
+                                           "pixel_sha256":  "96496c4e9eda18b36ec64ab0b553a8df40fc0b9c6e7182eee3db1e55afaa5fc8",
+                                           "width":  400,
+                                           "height":  400
+                                       },
+                             "expected_views":  [
+                                                    {
+                                                        "image_id":  7428,
+                                                        "product_id":  1169,
+                                                        "category_id":  2,
+                                                        "path":  "cabinet_final/171869275357_1.JPG",
+                                                        "original_split":  "train",
+                                                        "sha256":  "f8bae8bd5894b93d604d44e23ddb8dc40cb7fcbc0201e581be5bc620ffe68444",
+                                                        "pixel_sha256":  "05a83b17e481cd8dd4e83814f048f39d54e199cd023184fe562f332927261440",
+                                                        "width":  400,
+                                                        "height":  400
+                                                    },
+                                                    {
+                                                        "image_id":  7427,
+                                                        "product_id":  1169,
+                                                        "category_id":  2,
+                                                        "path":  "cabinet_final/171869275357_0.JPG",
+                                                        "original_split":  "train",
+                                                        "sha256":  "fcd9da3a8bc294323737c9240b142805f35667e3bae570038437ba3b5e75609e",
+                                                        "pixel_sha256":  "bfaeb96da1d9adfa5a67dd6fb0256b30d0f0f64c0d98206702f8a8c682a75a20",
+                                                        "width":  400,
+                                                        "height":  400
+                                                    }
+                                                ],
+                             "reason":  "Same SOP product_id, different unique views; manually selected by user before retrieval. First listed image is the query."
+                         },
+                         {
+                             "category_id":  9,
+                             "query":  {
+                                           "image_id":  44686,
+                                           "product_id":  8161,
+                                           "category_id":  9,
+                                           "path":  "sofa_final/181731980338_1.JPG",
+                                           "original_split":  "train",
+                                           "sha256":  "bd215a8c8a0057159cc1f260f513790caeefdde38ef2d0e3bb74af8b75c06b59",
+                                           "pixel_sha256":  "cc920917625e4ef130206d87c9e0fc5d60da5a5ea54e6c27a2536d8a015f3d9f",
+                                           "width":  3000,
+                                           "height":  2400
+                                       },
+                             "expected_views":  [
+                                                    {
+                                                        "image_id":  44688,
+                                                        "product_id":  8161,
+                                                        "category_id":  9,
+                                                        "path":  "sofa_final/181731980338_3.JPG",
+                                                        "original_split":  "train",
+                                                        "sha256":  "7977cc1d019ff35f5b7efabb2ad4ea7a80784c6fbcf358f5abf526d957cf9cea",
+                                                        "pixel_sha256":  "2ae8599c567ceef1be6f1f6e26fbcaa96ed8b38f07dfb3712dfa47cde8405843",
+                                                        "width":  3000,
+                                                        "height":  2400
+                                                    },
+                                                    {
+                                                        "image_id":  44685,
+                                                        "product_id":  8161,
+                                                        "category_id":  9,
+                                                        "path":  "sofa_final/181731980338_0.JPG",
+                                                        "original_split":  "train",
+                                                        "sha256":  "ef97f2d08b12ff34fd741df463a40df68b5f9d02ba19d3a1231475f34c1fa513",
+                                                        "pixel_sha256":  "5de7b1beead1dcdc7a56104b9605002d7023d242bb6dabc93a7f632d02e3683a",
+                                                        "width":  3000,
+                                                        "height":  2400
+                                                    },
+                                                    {
+                                                        "image_id":  44689,
+                                                        "product_id":  8161,
+                                                        "category_id":  9,
+                                                        "path":  "sofa_final/181731980338_4.JPG",
+                                                        "original_split":  "train",
+                                                        "sha256":  "f21edc7ec52bee2711eea4aa4f4ce14dadfd2892434be0d03c748f074ea2217c",
+                                                        "pixel_sha256":  "64fcc3739f5711d83a386ffaf66180b157e0ce03ae4c2c721c633160c78aec0d",
+                                                        "width":  3000,
+                                                        "height":  2400
+                                                    },
+                                                    {
+                                                        "image_id":  44687,
+                                                        "product_id":  8161,
+                                                        "category_id":  9,
+                                                        "path":  "sofa_final/181731980338_2.JPG",
+                                                        "original_split":  "train",
+                                                        "sha256":  "31181b9e62297081dcad6827fb43013c81087395620094fe51058499a490fa96",
+                                                        "pixel_sha256":  "0eaacdc9e5051aa6599ce614a29255c8cebf146ccc0e5cd37f565a46b4db10cb",
+                                                        "width":  3000,
+                                                        "height":  2400
+                                                    },
+                                                    {
+                                                        "image_id":  44690,
+                                                        "product_id":  8161,
+                                                        "category_id":  9,
+                                                        "path":  "sofa_final/181731980338_5.JPG",
+                                                        "original_split":  "train",
+                                                        "sha256":  "fbefd82d442e96079cf97a0753d9e25a1f8bb442c84020eb099fc7700b4d910c",
+                                                        "pixel_sha256":  "6a3e51ebd1f9c3971cb2538771e2c21d08ceb9414120c4c782df818ebbd72ab8",
+                                                        "width":  3000,
+                                                        "height":  2400
+                                                    }
+                                                ],
+                             "reason":  "Same SOP product_id, different unique views; manually selected by user before retrieval. First listed image is the query."
+                         },
+                         {
+                             "category_id":  11,
+                             "query":  {
+                                           "image_id":  113651,
+                                           "product_id":  21316,
+                                           "category_id":  11,
+                                           "path":  "table_final/311194069261_1.JPG",
+                                           "original_split":  "test",
+                                           "sha256":  "9d62c98896797a8b8faf64dc7cc1e0e2884987b16de3d5b0bb90ea1a6a0d3a35",
+                                           "pixel_sha256":  "c6825022a50115b8fe370717aca07a846f23c91cebdca6125df380ab4493e420",
+                                           "width":  300,
+                                           "height":  400
+                                       },
+                             "expected_views":  [
+                                                    {
+                                                        "image_id":  113653,
+                                                        "product_id":  21316,
+                                                        "category_id":  11,
+                                                        "path":  "table_final/311194069261_3.JPG",
+                                                        "original_split":  "test",
+                                                        "sha256":  "1cce05119e5708bca517387b37fcd69bf57bd421beb23805fa21f37b4d9392a5",
+                                                        "pixel_sha256":  "670acd1ba3fde96ba68a3d3d1405217b9fad5890e0aac06390b5b1164a7510e2",
+                                                        "width":  201,
+                                                        "height":  400
+                                                    },
+                                                    {
+                                                        "image_id":  113652,
+                                                        "product_id":  21316,
+                                                        "category_id":  11,
+                                                        "path":  "table_final/311194069261_2.JPG",
+                                                        "original_split":  "test",
+                                                        "sha256":  "f6fa6887136f3b35375a1b35aa152e36d185bbc384ce0fe07f6ca5dfd7e8d95c",
+                                                        "pixel_sha256":  "862258e3bcdc90cc7b01cfede6f63a0aa37e187d14ad785b13a5d5bb2514a463",
+                                                        "width":  222,
+                                                        "height":  400
+                                                    },
+                                                    {
+                                                        "image_id":  113650,
+                                                        "product_id":  21316,
+                                                        "category_id":  11,
+                                                        "path":  "table_final/311194069261_0.JPG",
+                                                        "original_split":  "test",
+                                                        "sha256":  "84b40d80c9a9a6fd639000e428685758501820508c2cd8a70c2718c744b33c8e",
+                                                        "pixel_sha256":  "22f046bddfc90c63de731edff9f20724527115b7fedb4e2170e487b5cf8c6838",
+                                                        "width":  224,
+                                                        "height":  400
+                                                    }
+                                                ],
+                             "reason":  "Same SOP product_id, different unique views; manually selected by user before retrieval. First listed image is the query."
+                         }
+                     ]
+}

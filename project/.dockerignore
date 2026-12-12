@@ -1,0 +1,11 @@
+**
+!triton_server/
+!triton_server/Dockerfile
+!triton_server/requirements.txt
+!src/
+!src/product_search/
+!src/product_search/**
+!model_repository/
+!model_repository/**
+**/__pycache__/
+**/*.pyc

@@ -1,0 +1,23 @@
+# Local Python environments and generated files
+.venv/
+.venv-repro/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Downloaded images, model weights, embeddings and indexes
+data/
+artifacts/
+.cache/
+
+# Local configuration
+.env
+.env.*
+!.env.example

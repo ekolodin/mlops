@@ -1,0 +1,22 @@
+services:
+  triton:
+    build:
+      context: .
+      dockerfile: triton_server/Dockerfile
+    image: sop-search-triton:25.08
+    ports:
+      - "127.0.0.1:8500:8000"
+    shm_size: "256mb"
+    volumes:
+      - type: bind
+        source: ${SOP_INDEX_DIR:-./artifacts/index-multiview}
+        target: /index
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/v2/models/product_search/ready', timeout=5)"]
+      interval: 5s
+      timeout: 10s
+      retries: 24
+      start_period: 30s

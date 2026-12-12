@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sop-product-search"
+version = "0.1.0"
+description = "Product image retrieval with Stanford Online Products, FAISS and Triton"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["Pillow==13.0.0"]
+
+[project.scripts]
+product-search = "product_search.cli:main"
+
+[project.optional-dependencies]
+search = ["numpy==2.2.6", "faiss-cpu==1.13.0"]
+embeddings = [
+    "numpy==2.2.6",
+    "torch==2.9.1",
+    "torchvision==0.24.1",
+    "transformers==4.57.3",
+]
+dev = [
+    "build>=1,<2",
+    "pytest>=8,<10",
+    "ruff>=0.9,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
