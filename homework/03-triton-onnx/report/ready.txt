@@ -1,0 +1,1 @@
+HTTP 200: /v2/models/ensemble/ready

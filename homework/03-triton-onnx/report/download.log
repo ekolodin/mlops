@@ -1,0 +1,2 @@
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:00<00:00, 14.63it/s]Fetching 9 files: 100%|██████████| 9/9 [00:19<00:00,  2.19s/it]
+Downloaded sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41 to /home/apoip1/projects/mlops-hw2/homework/03-triton-onnx/artifacts/hf_model

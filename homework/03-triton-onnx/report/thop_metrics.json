@@ -1,0 +1,18 @@
+{
+  "input_shapes": {
+    "TOKEN_IDS": [
+      1,
+      128
+    ],
+    "ATTENTION_MASK": [
+      1,
+      128
+    ]
+  },
+  "parameters": 22565376,
+  "macs": 1434451968,
+  "flops": 2868903936,
+  "counted": "All Linear matrix products, QK^T and attention-probability times V",
+  "excluded": "Bias additions, embedding lookup, LayerNorm, softmax, GELU, residuals, masking, mean pooling and normalization",
+  "attention_hook_includes_qkv": true
+}

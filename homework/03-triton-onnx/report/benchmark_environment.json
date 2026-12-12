@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-11T23:57:23.751131+00:00",
+  "python": "3.12.3",
+  "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu_model": "11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz",
+  "logical_cpus_visible": 8,
+  "cpu_max": null,
+  "device": "CPU",
+  "versions": {
+    "torch": "2.8.0+cpu",
+    "numpy": "2.2.6",
+    "transformers": "4.55.4",
+    "tokenizers": "0.21.4",
+    "huggingface-hub": "0.34.4",
+    "onnx": "1.19.0",
+    "onnxscript": "0.4.0",
+    "onnx-ir": "0.1.9",
+    "onnxruntime": "1.22.1",
+    "ultralytics-thop": "2.0.16",
+    "tritonclient": "2.60.0"
+  },
+  "docker_cli_available": true
+}

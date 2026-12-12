@@ -1,0 +1,3 @@
+# The Python backend only needs the Rust tokenizer and NumPy, not PyTorch.
+numpy==2.2.6
+tokenizers==0.21.4

@@ -1,0 +1,30 @@
+{
+  "config_protobuf_parse_and_contracts": true,
+  "tokenizer_parity_with_transformers": true,
+  "text_cases": [
+    "English",
+    "empty",
+    "Unicode",
+    "truncation"
+  ],
+  "l2_normalization": true,
+  "checks": [
+    {
+      "batch": 1,
+      "max_abs_error": 1.6577541828155518e-07,
+      "shape": [
+        1,
+        384
+      ]
+    },
+    {
+      "batch": 4,
+      "max_abs_error": 2.682209014892578e-07,
+      "shape": [
+        4,
+        384
+      ]
+    }
+  ],
+  "live_triton_test": false
+}

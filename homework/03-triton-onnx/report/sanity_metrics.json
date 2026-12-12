@@ -1,0 +1,26 @@
+{
+  "server_url": "localhost:8000",
+  "warmup_requests": 20,
+  "onnx_sha256": "8551d44a323fb0507fdc9010775bac10c327743d7947baf12164a0363208d2c5",
+  "tokenizer_parity": true,
+  "rtol": 0.001,
+  "atol": 0.0001,
+  "checks": [
+    {
+      "batch": 1,
+      "shape": [
+        1,
+        384
+      ],
+      "max_abs_error": 0.0
+    },
+    {
+      "batch": 4,
+      "shape": [
+        4,
+        384
+      ],
+      "max_abs_error": 0.0
+    }
+  ]
+}
