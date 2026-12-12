@@ -1,0 +1,4 @@
+models/embedder-onnx/1/
+gpu-models/embedder-trt/1/
+__pycache__/
+.venv/

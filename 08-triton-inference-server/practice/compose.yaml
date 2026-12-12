@@ -1,0 +1,17 @@
+services:
+  triton:
+    build: .
+    ports:
+      - "127.0.0.1:8500:8000"
+    volumes:
+      - ./models:/models:ro
+    shm_size: 1gb
+    command:
+      - tritonserver
+      - --model-repository=/models
+      - --disable-auto-complete-config
+    healthcheck:
+      test: ["CMD", "curl", "--silent", "--fail", "http://localhost:8000/v2/models/ensemble-embedders/ready"]
+      interval: 3s
+      timeout: 2s
+      retries: 60
