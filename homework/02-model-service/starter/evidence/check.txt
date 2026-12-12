@@ -1,0 +1,7 @@
+Resolved 50 packages in 11ms
+Audited 47 packages in 8ms
+cats-default: In this image we can see two cats on the couch.
+bee-24: In this image there are flowers and plants.
+candy-24: In this image we can see a hand with some objects on it.
+cats-one-token: In
+OK: 4 captions × Python/HTTP/gRPC; 6 shared invalid inputs + invalid HTTP base64

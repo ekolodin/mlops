@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Из starter/: bash run_tools.sh pytest -q tests/test_given.py
+export MSYS_NO_PATHCONV=1
 set -euo pipefail
 cd "$(dirname "$0")"
 if ! docker network inspect hw2-network >/dev/null 2>&1; then
