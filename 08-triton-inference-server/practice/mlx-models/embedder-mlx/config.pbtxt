@@ -1,0 +1,11 @@
+name: "embedder-mlx"
+backend: "python"
+max_batch_size: 4
+input [{ name: "pixel_values" data_type: TYPE_FP32 dims: [3, 256, 256] }]
+output [{ name: "image_embeds" data_type: TYPE_FP32 dims: [768] }]
+# Здесь работает HTTP-клиент. Вычисления MLX выполняются в macOS на Apple GPU.
+instance_group [{ kind: KIND_CPU count: 1 }]
+parameters {
+  key: "server_url"
+  value: { string_value: "http://host.docker.internal:8503" }
+}
