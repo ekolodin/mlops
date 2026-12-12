@@ -1,0 +1,38 @@
+{
+  "dataset": {
+    "name": "sentence-transformers/agnews",
+    "revision": "e8a1e3d19a3c0c6da937ceaebc94a120b5003b9d",
+    "selection": "First N non-empty descriptions unique after Unicode NFKC, trim, and whitespace collapse; source order preserved."
+  },
+  "model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "max_sequence_length": 256
+  },
+  "index": {
+    "type": "IndexIDMap2(IndexFlatIP)",
+    "metric": "cosine via L2 normalization and inner product",
+    "dimension": 384,
+    "vector_count": 100000,
+    "neighbor_count": 5
+  },
+  "artifacts": {
+    "catalog.parquet": {
+      "sha256": "077b8ea7ff12c582ac2028d504505cda2249c5d94b6524d012cc3e12ae36647d",
+      "bytes": 18544529
+    },
+    "embeddings.npy": {
+      "sha256": "7a79ae21cb590597be1bb26829c8d1f8ff5676db424c7e169c10ea6cb0752ecb",
+      "bytes": 153600128
+    },
+    "index.faiss": {
+      "sha256": "92c6165e0c55f4ddcb23554154b20cdde6a90275701c590561442062861f4830",
+      "bytes": 154400090
+    }
+  },
+  "build": {
+    "batch_size": 64,
+    "truncated_text_count": 431,
+    "elapsed_seconds": 1210.361
+  }
+}

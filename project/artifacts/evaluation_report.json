@@ -1,0 +1,320 @@
+{
+  "contract_validation": {
+    "invalid_dimension": 383,
+    "invalid_request_rejected": true,
+    "valid_request_succeeded_after_error": true
+  },
+  "known_object_retrieval": {
+    "passed": 10,
+    "total": 10,
+    "results": [
+      {
+        "expected_id": 0,
+        "returned_ids": [
+          0,
+          26706,
+          28451,
+          58118,
+          60763
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 1,
+        "returned_ids": [
+          1,
+          31194,
+          43353,
+          16613,
+          49616
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 2,
+        "returned_ids": [
+          2,
+          147,
+          7267,
+          97984,
+          87000
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 3,
+        "returned_ids": [
+          3,
+          37257,
+          21233,
+          52040,
+          55970
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 4,
+        "returned_ids": [
+          4,
+          33427,
+          64367,
+          20466,
+          75576
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 5,
+        "returned_ids": [
+          5,
+          90910,
+          33617,
+          91225,
+          77000
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 6,
+        "returned_ids": [
+          6,
+          92490,
+          8136,
+          64281,
+          22795
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 7,
+        "returned_ids": [
+          7,
+          48401,
+          21827,
+          20120,
+          80254
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 8,
+        "returned_ids": [
+          8,
+          4448,
+          30057,
+          52962,
+          17923
+        ],
+        "passed": true
+      },
+      {
+        "expected_id": 9,
+        "returned_ids": [
+          9,
+          3828,
+          18899,
+          75507,
+          996
+        ],
+        "passed": true
+      }
+    ]
+  },
+  "new_query_retrieval": {
+    "hits": 7,
+    "total": 10,
+    "hit_at_5": 0.7,
+    "results": [
+      {
+        "query": "Helicopter Crashes in Colombian Drug War, Kills 20",
+        "expected_ids": [
+          0
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          0,
+          26706,
+          60763,
+          58118,
+          8163
+        ],
+        "hit": true
+      },
+      {
+        "query": "Police Use Taser on Python to Free Man",
+        "expected_ids": [
+          1
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          1,
+          43353,
+          31194,
+          2063,
+          64528
+        ],
+        "hit": true
+      },
+      {
+        "query": "Zidane apologizes for head butt",
+        "expected_ids": [
+          2
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          2,
+          57326,
+          97984,
+          62096,
+          62372
+        ],
+        "hit": true
+      },
+      {
+        "query": "Iraqi PM Says Sticking to January Election Plan",
+        "expected_ids": [
+          3
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          36884,
+          39101,
+          52040,
+          36837,
+          2723
+        ],
+        "hit": false
+      },
+      {
+        "query": "Ga. Crematory Operator to Plead Guilty",
+        "expected_ids": [
+          4
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          75576,
+          33427,
+          74158,
+          82890,
+          1967
+        ],
+        "hit": false
+      },
+      {
+        "query": "Long-driving Kuehne finally breaks out of 2004 slump",
+        "expected_ids": [
+          5
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          712,
+          76614,
+          41162,
+          70209,
+          96085
+        ],
+        "hit": false
+      },
+      {
+        "query": "Sony will delay EU debut of PlayStation 3",
+        "expected_ids": [
+          6
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          6,
+          92490,
+          8136,
+          59113,
+          64281
+        ],
+        "hit": true
+      },
+      {
+        "query": "Crooner Frankie Laine dies at 93",
+        "expected_ids": [
+          7
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          48401,
+          7,
+          86692,
+          51115,
+          3140
+        ],
+        "hit": true
+      },
+      {
+        "query": "Bush Now Saying 'We Will Win' Terror War",
+        "expected_ids": [
+          8
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          30057,
+          8,
+          17923,
+          4448,
+          52962
+        ],
+        "hit": true
+      },
+      {
+        "query": "Spain crowns Argentine chef tapas king",
+        "expected_ids": [
+          9
+        ],
+        "reason": "The title and catalog description come from the same AG News row.",
+        "returned_ids": [
+          9,
+          3828,
+          72663,
+          35336,
+          45980
+        ],
+        "hit": true
+      }
+    ]
+  },
+  "analyzed_example": {
+    "query": "Helicopter Crashes in Colombian Drug War, Kills 20",
+    "expected_ids": [
+      0
+    ],
+    "neighbors": [
+      {
+        "object_id": 0,
+        "source_row": 0,
+        "title": "Helicopter Crashes in Colombian Drug War, Kills 20",
+        "description": "BOGOTA, Colombia  - A U.S.-made helicopter on an  anti-drugs mission crashed in the Colombian jungle on Thursday,  killing all 20 Colombian soldiers aboard, the army said."
+      },
+      {
+        "object_id": 26706,
+        "source_row": 27199,
+        "title": "Helicopter Crashes in Colombian Drug War, Kills 20",
+        "description": "BOGOTA, Colombia  - A U.S.-made helicopter on ananti-drugs mission crashed in the Colombian jungle on Thursday,killing all 20 Colombian soldiers aboard, the army said."
+      },
+      {
+        "object_id": 60763,
+        "source_row": 63112,
+        "title": "16 killed in Afghan helicopter crash",
+        "description": "A helicopter crashed in the mountains of eastern Afghanistan, killing all 16 people on board, including at least two American civilians, officials said Thursday."
+      },
+      {
+        "object_id": 58118,
+        "source_row": 60282,
+        "title": "U.S. coalition chopper crashes in Afghanistan",
+        "description": "A helicopter from the U.S.-led coalition force in Afghanistan crashed on Sunday after reporting engine failure, the coalition said, but it did not say if there were any casualties."
+      },
+      {
+        "object_id": 8163,
+        "source_row": 8226,
+        "title": "Venezuelan Military Plane Crashes, Killing 25, Union Radio Says",
+        "description": "A Venezuelan military plane crashed yesterday afternoon as it approached its base in the central industrial state of Aragua, killing all 25 on board, Union Radio reported."
+      }
+    ],
+    "analysis": "The expected article is ranked first. ID 26706 is the same story with damaged whitespace, showing that exact normalized-text deduplication does not remove all near-duplicates. The remaining results are topically relevant helicopter crashes."
+  },
+  "difficult_example_analysis": "Three title queries missed their paired description in top 5. The titles are short or entity-heavy, while the exact index optimizes semantic similarity rather than pair identity; this is reflected in Hit@5 and is not hidden by changing expected IDs after search."
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "query": "Helicopter Crashes in Colombian Drug War, Kills 20",
+    "expected_ids": [
+      0
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Police Use Taser on Python to Free Man",
+    "expected_ids": [
+      1
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Zidane apologizes for head butt",
+    "expected_ids": [
+      2
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Iraqi PM Says Sticking to January Election Plan",
+    "expected_ids": [
+      3
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Ga. Crematory Operator to Plead Guilty",
+    "expected_ids": [
+      4
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Long-driving Kuehne finally breaks out of 2004 slump",
+    "expected_ids": [
+      5
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Sony will delay EU debut of PlayStation 3",
+    "expected_ids": [
+      6
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Crooner Frankie Laine dies at 93",
+    "expected_ids": [
+      7
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Bush Now Saying 'We Will Win' Terror War",
+    "expected_ids": [
+      8
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  },
+  {
+    "query": "Spain crowns Argentine chef tapas king",
+    "expected_ids": [
+      9
+    ],
+    "reason": "The title and catalog description come from the same AG News row."
+  }
+]
