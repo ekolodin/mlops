@@ -1,0 +1,21 @@
+Some weights of the model checkpoint at /home/apoip1/projects/mlops-hw2/homework/03-triton-onnx/artifacts/hf_model were not used when initializing BertModel: ['pooler.dense.bias', 'pooler.dense.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{
+  "input_shapes": {
+    "TOKEN_IDS": [
+      1,
+      128
+    ],
+    "ATTENTION_MASK": [
+      1,
+      128
+    ]
+  },
+  "parameters": 22565376,
+  "macs": 1434451968,
+  "flops": 2868903936,
+  "counted": "All Linear matrix products, QK^T and attention-probability times V",
+  "excluded": "Bias additions, embedding lookup, LayerNorm, softmax, GELU, residuals, masking, mean pooling and normalization",
+  "attention_hook_includes_qkv": true
+}

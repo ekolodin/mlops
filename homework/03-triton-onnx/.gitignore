@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+artifacts/
+*.onnx
+*.onnx.data
+*.safetensors
+*.bin
+model_repository/text_preprocess/1/tokenizer/

@@ -1,0 +1,396 @@
+{
+  "fp32_tflops": 31.2,
+  "bandwidth_GB_s": 600,
+  "threshold_flop_per_byte": 52.0,
+  "sequence_length": 128,
+  "hidden_size": 384,
+  "heads": 12,
+  "head_size": 32,
+  "ffn_size": 1536,
+  "rows": [
+    {
+      "layer_and_shapes": "Q,K,V: 3 x [B,128,384]@[384,384]",
+      "batch": 4,
+      "flops": 453574656,
+      "traffic_bytes": 6492672,
+      "flops_per_byte": 69.859475,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "QK^T: [B,12,128,32]@[B,12,32,128]",
+      "batch": 4,
+      "flops": 50331648,
+      "traffic_bytes": 4718592,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Scale + additive mask: [B,12,128,128]",
+      "batch": 4,
+      "flops": 1572864,
+      "traffic_bytes": 6293504,
+      "flops_per_byte": 0.249919,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Softmax: [B,12,128,128]",
+      "batch": 4,
+      "flops": 3932160,
+      "traffic_bytes": 6291456,
+      "flops_per_byte": 0.625,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "AV: [B,12,128,128]@[B,12,128,32]",
+      "batch": 4,
+      "flops": 50331648,
+      "traffic_bytes": 4718592,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Attention output: [B,128,384]@[384,384]",
+      "batch": 4,
+      "flops": 151191552,
+      "traffic_bytes": 2164224,
+      "flops_per_byte": 69.859475,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "Residual add (each of 2): [B,128,384]",
+      "batch": 4,
+      "flops": 196608,
+      "traffic_bytes": 2359296,
+      "flops_per_byte": 0.083333,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "LayerNorm (each of 2): [B,128,384]",
+      "batch": 4,
+      "flops": 1572864,
+      "traffic_bytes": 1575936,
+      "flops_per_byte": 0.998051,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN up: [B,128,384]@[384,1536]",
+      "batch": 4,
+      "flops": 604766208,
+      "traffic_bytes": 6297600,
+      "flops_per_byte": 96.03122,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "GELU: [B,128,1536]",
+      "batch": 4,
+      "flops": 6291456,
+      "traffic_bytes": 6291456,
+      "flops_per_byte": 1.0,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN down: [B,128,1536]@[1536,384]",
+      "batch": 4,
+      "flops": 604176384,
+      "traffic_bytes": 6292992,
+      "flops_per_byte": 96.007811,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "One complete block (2 residuals, 2 LayerNorms)",
+      "batch": 4,
+      "flops": 1929707520,
+      "traffic_bytes": 57431552,
+      "flops_per_byte": 33.600128,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Q,K,V: 3 x [B,128,384]@[384,384]",
+      "batch": 32,
+      "flops": 3628597248,
+      "traffic_bytes": 39522816,
+      "flops_per_byte": 91.81019,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "QK^T: [B,12,128,32]@[B,12,32,128]",
+      "batch": 32,
+      "flops": 402653184,
+      "traffic_bytes": 37748736,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Scale + additive mask: [B,12,128,128]",
+      "batch": 32,
+      "flops": 12582912,
+      "traffic_bytes": 50348032,
+      "flops_per_byte": 0.249919,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Softmax: [B,12,128,128]",
+      "batch": 32,
+      "flops": 31457280,
+      "traffic_bytes": 50331648,
+      "flops_per_byte": 0.625,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "AV: [B,12,128,128]@[B,12,128,32]",
+      "batch": 32,
+      "flops": 402653184,
+      "traffic_bytes": 37748736,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Attention output: [B,128,384]@[384,384]",
+      "batch": 32,
+      "flops": 1209532416,
+      "traffic_bytes": 13174272,
+      "flops_per_byte": 91.81019,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "Residual add (each of 2): [B,128,384]",
+      "batch": 32,
+      "flops": 1572864,
+      "traffic_bytes": 18874368,
+      "flops_per_byte": 0.083333,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "LayerNorm (each of 2): [B,128,384]",
+      "batch": 32,
+      "flops": 12582912,
+      "traffic_bytes": 12585984,
+      "flops_per_byte": 0.999756,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN up: [B,128,384]@[384,1536]",
+      "batch": 32,
+      "flops": 4838129664,
+      "traffic_bytes": 33822720,
+      "flops_per_byte": 143.043778,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "GELU: [B,128,1536]",
+      "batch": 32,
+      "flops": 50331648,
+      "traffic_bytes": 50331648,
+      "flops_per_byte": 1.0,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN down: [B,128,1536]@[1536,384]",
+      "batch": 32,
+      "flops": 4833411072,
+      "traffic_bytes": 33818112,
+      "flops_per_byte": 142.923741,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "One complete block (2 residuals, 2 LayerNorms)",
+      "batch": 32,
+      "flops": 15437660160,
+      "traffic_bytes": 409767424,
+      "flops_per_byte": 37.674201,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Q,K,V: 3 x [B,128,384]@[384,384]",
+      "batch": 128,
+      "flops": 14514388992,
+      "traffic_bytes": 152769024,
+      "flops_per_byte": 95.008717,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "QK^T: [B,12,128,32]@[B,12,32,128]",
+      "batch": 128,
+      "flops": 1610612736,
+      "traffic_bytes": 150994944,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Scale + additive mask: [B,12,128,128]",
+      "batch": 128,
+      "flops": 50331648,
+      "traffic_bytes": 201392128,
+      "flops_per_byte": 0.249919,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Softmax: [B,12,128,128]",
+      "batch": 128,
+      "flops": 125829120,
+      "traffic_bytes": 201326592,
+      "flops_per_byte": 0.625,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "AV: [B,12,128,128]@[B,12,128,32]",
+      "batch": 128,
+      "flops": 1610612736,
+      "traffic_bytes": 150994944,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Attention output: [B,128,384]@[384,384]",
+      "batch": 128,
+      "flops": 4838129664,
+      "traffic_bytes": 50923008,
+      "flops_per_byte": 95.008717,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "Residual add (each of 2): [B,128,384]",
+      "batch": 128,
+      "flops": 6291456,
+      "traffic_bytes": 75497472,
+      "flops_per_byte": 0.083333,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "LayerNorm (each of 2): [B,128,384]",
+      "batch": 128,
+      "flops": 50331648,
+      "traffic_bytes": 50334720,
+      "flops_per_byte": 0.999939,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN up: [B,128,384]@[384,1536]",
+      "batch": 128,
+      "flops": 19352518656,
+      "traffic_bytes": 128194560,
+      "flops_per_byte": 150.96209,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "GELU: [B,128,1536]",
+      "batch": 128,
+      "flops": 201326592,
+      "traffic_bytes": 201326592,
+      "flops_per_byte": 1.0,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN down: [B,128,1536]@[1536,384]",
+      "batch": 128,
+      "flops": 19333644288,
+      "traffic_bytes": 128189952,
+      "flops_per_byte": 150.820279,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "One complete block (2 residuals, 2 LayerNorms)",
+      "batch": 128,
+      "flops": 61750640640,
+      "traffic_bytes": 1617776128,
+      "flops_per_byte": 38.170078,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Q,K,V: 3 x [B,128,384]@[384,384]",
+      "batch": 512,
+      "flops": 58057555968,
+      "traffic_bytes": 605753856,
+      "flops_per_byte": 95.843477,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "QK^T: [B,12,128,32]@[B,12,32,128]",
+      "batch": 512,
+      "flops": 6442450944,
+      "traffic_bytes": 603979776,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Scale + additive mask: [B,12,128,128]",
+      "batch": 512,
+      "flops": 201326592,
+      "traffic_bytes": 805568512,
+      "flops_per_byte": 0.249919,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Softmax: [B,12,128,128]",
+      "batch": 512,
+      "flops": 503316480,
+      "traffic_bytes": 805306368,
+      "flops_per_byte": 0.625,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "AV: [B,12,128,128]@[B,12,128,32]",
+      "batch": 512,
+      "flops": 6442450944,
+      "traffic_bytes": 603979776,
+      "flops_per_byte": 10.666667,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "Attention output: [B,128,384]@[384,384]",
+      "batch": 512,
+      "flops": 19352518656,
+      "traffic_bytes": 201917952,
+      "flops_per_byte": 95.843477,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "Residual add (each of 2): [B,128,384]",
+      "batch": 512,
+      "flops": 25165824,
+      "traffic_bytes": 301989888,
+      "flops_per_byte": 0.083333,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "LayerNorm (each of 2): [B,128,384]",
+      "batch": 512,
+      "flops": 201326592,
+      "traffic_bytes": 201329664,
+      "flops_per_byte": 0.999985,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN up: [B,128,384]@[384,1536]",
+      "batch": 512,
+      "flops": 77410074624,
+      "traffic_bytes": 505681920,
+      "flops_per_byte": 153.080566,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "GELU: [B,128,1536]",
+      "batch": 512,
+      "flops": 805306368,
+      "traffic_bytes": 805306368,
+      "flops_per_byte": 1.0,
+      "a10_limit": "memory"
+    },
+    {
+      "layer_and_shapes": "FFN down: [B,128,1536]@[1536,384]",
+      "batch": 512,
+      "flops": 77334577152,
+      "traffic_bytes": 505677312,
+      "flops_per_byte": 152.932661,
+      "a10_limit": "compute"
+    },
+    {
+      "layer_and_shapes": "One complete block (2 residuals, 2 LayerNorms)",
+      "batch": 512,
+      "flops": 247002562560,
+      "traffic_bytes": 6449810944,
+      "flops_per_byte": 38.296093,
+      "a10_limit": "memory"
+    }
+  ]
+}

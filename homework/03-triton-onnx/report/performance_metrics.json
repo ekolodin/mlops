@@ -1,0 +1,29 @@
+{
+  "batch_size": 1,
+  "model": "ensemble",
+  "instances_per_backend": 1,
+  "onnx_sha256": "8551d44a323fb0507fdc9010775bac10c327743d7947baf12164a0363208d2c5",
+  "dynamic_batching": false,
+  "onnx_threads": {
+    "intra_op": 2,
+    "inter_op": 1
+  },
+  "request_sha256": "24654c2cb7a6b13993e24f3735b0f7fc68f2f451c7ffe454de3f53ce04ea59cb",
+  "config_sha256": {
+    "text_preprocess": "a2e370230f37cbd24845b03b92a00709f38a24ad3c9b370e3ae82cd8a038d399",
+    "text_encoder": "0607b346b0a9411b098155b04a7a46c07541e035504a78a5a7cb50bbb0f28ee4",
+    "ensemble": "cfcae1cd57b403aa98c85997f20b6aa7f6f42738a9bcd6b5e0929e390f55171e"
+  },
+  "results": [
+    {
+      "concurrency": 1,
+      "objects_per_second": 38.319,
+      "client_p95_ms": 36.717
+    },
+    {
+      "concurrency": 4,
+      "objects_per_second": 38.4298,
+      "client_p95_ms": 138.914
+    }
+  ]
+}

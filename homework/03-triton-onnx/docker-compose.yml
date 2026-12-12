@@ -1,0 +1,23 @@
+services:
+  triton:
+    build: .
+    shm_size: "1gb"
+    ports:
+      - "8000:8000"
+      - "8001:8001"
+      - "8002:8002"
+    volumes:
+      - ./model_repository:/models:ro
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://localhost:8000/v2/models/ensemble/ready"]
+      interval: 5s
+      timeout: 3s
+      retries: 60
+      start_period: 30s
+  perf:
+    image: nvcr.io/nvidia/tritonserver:25.08-py3-sdk
+    profiles: ["tools"]
+    working_dir: /work
+    volumes:
+      - .:/work
+    entrypoint: ["perf_analyzer"]

@@ -1,0 +1,15 @@
+Some weights of the model checkpoint at /home/apoip1/projects/mlops-hw2/homework/03-triton-onnx/artifacts/hf_model were not used when initializing BertModel: ['pooler.dense.bias', 'pooler.dense.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+W1211 23:03:16.229000 1194 .venv/lib/python3.12/site-packages/torch/onnx/_internal/exporter/_registration.py:107] torchvision is not installed. Skipping torchvision::nms
+/home/apoip1/projects/mlops-hw2/homework/03-triton-onnx/.venv/lib/python3.12/site-packages/torch/onnx/_internal/exporter/_dynamic_shapes.py:264: UserWarning: # The axis name: batch will not be used, since it shares the same shape constraints with another axis: batch.
+  warnings.warn(
+[torch.onnx] Obtain model graph for `SentenceEncoder([...]` with `torch.export.export(..., strict=False)`...
+[torch.onnx] Obtain model graph for `SentenceEncoder([...]` with `torch.export.export(..., strict=False)`... ✅
+[torch.onnx] Run decomposition...
+[torch.onnx] Run decomposition... ✅
+[torch.onnx] Translate the graph into ONNX...
+[torch.onnx] Translate the graph into ONNX... ✅
+Applied 35 of general pattern rewrite rules.
+B=1: shape=(1, 384); max_abs_error=2.607703209e-07
+B=4: shape=(4, 384); max_abs_error=2.011656761e-07

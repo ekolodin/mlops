@@ -1,0 +1,29 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "opset": 18,
+  "onnx_sha256": "8551d44a323fb0507fdc9010775bac10c327743d7947baf12164a0363208d2c5",
+  "sequence_length": 128,
+  "embedding_dim": 384,
+  "dynamic_batch_symbol": "batch",
+  "rtol": 0.001,
+  "atol": 0.0001,
+  "checks": [
+    {
+      "batch": 1,
+      "shape": [
+        1,
+        384
+      ],
+      "max_abs_error": 2.60770320892334e-07
+    },
+    {
+      "batch": 4,
+      "shape": [
+        4,
+        384
+      ],
+      "max_abs_error": 2.0116567611694336e-07
+    }
+  ]
+}
