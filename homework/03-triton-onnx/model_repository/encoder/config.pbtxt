@@ -1,0 +1,11 @@
+name: "encoder"
+platform: "onnxruntime_onnx"
+max_batch_size: 32
+input [
+  { name: "TOKEN_IDS" data_type: TYPE_INT64 dims: [64] },
+  { name: "ATTENTION_MASK" data_type: TYPE_INT64 dims: [64] }
+]
+output [{ name: "EMBEDDING" data_type: TYPE_FP32 dims: [384] }]
+instance_group [{ count: 1 kind: KIND_CPU }]
+parameters { key: "intra_op_thread_count" value { string_value: "4" } }
+parameters { key: "inter_op_thread_count" value { string_value: "1" } }

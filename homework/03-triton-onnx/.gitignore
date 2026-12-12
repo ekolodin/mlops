@@ -1,0 +1,3 @@
+model_repository/encoder/1/*.onnx*
+model_repository/preprocess/1/tokenizer.json
+.cache/

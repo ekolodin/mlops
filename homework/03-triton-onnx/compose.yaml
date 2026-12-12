@@ -1,0 +1,21 @@
+services:
+  triton:
+    build: .
+    ports:
+      - "127.0.0.1:8030:8000"
+    shm_size: 256mb
+    volumes:
+      - ./model_repository:/models:ro
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v2/models/ensemble/ready', timeout=2)"]
+      interval: 3s
+      timeout: 3s
+      retries: 45
+  perf:
+    image: nvcr.io/nvidia/tritonserver:25.02-py3-sdk@sha256:8d915277db8d2c9af756c4b6978b1306cb1008d00c0a814ca0fc4ca8b3167810
+    profiles: ["bench"]
+    entrypoint: ["perf_analyzer"]
+    working_dir: /work
+    volumes:
+      - ./inputs.json:/work/inputs.json:ro
+      - ./report:/work/report
