@@ -1,0 +1,5 @@
+model_repository/encoder/1/*.onnx
+model_repository/encoder/1/*.onnx.data
+__pycache__/
+.cache/
+*.pyc

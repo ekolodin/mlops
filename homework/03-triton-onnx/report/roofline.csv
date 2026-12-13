@@ -1,0 +1,13 @@
+layer,kind,input_shape_B1,output_shape_B1,batch,FLOP,bytes,FLOP_per_byte,A10_limit
+conv_stem,standard,"(1, 3, 224, 224)","(1, 16, 112, 112)",4,43352064,5621440,7.712,memory
+conv_stem,standard,"(1, 3, 224, 224)","(1, 16, 112, 112)",32,346816512,44959424,7.714,memory
+conv_stem,standard,"(1, 3, 224, 224)","(1, 16, 112, 112)",128,1387266048,179832512,7.714,memory
+conv_stem,standard,"(1, 3, 224, 224)","(1, 16, 112, 112)",512,5549064192,719324864,7.714,memory
+blocks.2.1.conv_dw,depthwise,"(1, 240, 14, 14)","(1, 240, 14, 14)",4,9408000,1529280,6.152,memory
+blocks.2.1.conv_dw,depthwise,"(1, 240, 14, 14)","(1, 240, 14, 14)",32,75264000,12066240,6.238,memory
+blocks.2.1.conv_dw,depthwise,"(1, 240, 14, 14)","(1, 240, 14, 14)",128,301056000,48192960,6.247,memory
+blocks.2.1.conv_dw,depthwise,"(1, 240, 14, 14)","(1, 240, 14, 14)",512,1204224000,192699840,6.249,memory
+blocks.1.0.conv_pw,pointwise,"(1, 16, 56, 56)","(1, 72, 56, 56)",4,28901376,4420096,6.539,memory
+blocks.1.0.conv_pw,pointwise,"(1, 16, 56, 56)","(1, 72, 56, 56)",32,231211008,35328512,6.545,memory
+blocks.1.0.conv_pw,pointwise,"(1, 16, 56, 56)","(1, 72, 56, 56)",128,924844032,141300224,6.545,memory
+blocks.1.0.conv_pw,pointwise,"(1, 16, 56, 56)","(1, 72, 56, 56)",512,3699376128,565187072,6.545,memory

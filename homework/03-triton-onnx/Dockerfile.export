@@ -1,0 +1,9 @@
+ARG EXPORT_BASE=python:3.13.12-slim
+FROM ${EXPORT_BASE}
+WORKDIR /workspace
+RUN pip install --no-cache-dir --extra-index-url https://download.pytorch.org/whl/cpu \
+    torch==2.10.0+cpu torchvision==0.25.0+cpu timm==1.0.24 \
+    onnx==1.20.1 onnxscript==0.6.2 onnxruntime==1.24.2 \
+    huggingface_hub==0.36.2 safetensors==0.8.0 ultralytics-thop==2.0.18 pillow==12.1.0 \
+    'tritonclient[http]==2.60.0'
+ENV HF_HUB_DISABLE_XET=1 HF_HUB_OFFLINE=0 TRANSFORMERS_OFFLINE=0 HF_HOME=/cache/huggingface
