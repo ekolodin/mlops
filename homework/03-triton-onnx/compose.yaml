@@ -1,0 +1,31 @@
+services:
+  triton:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    shm_size: 1gb
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/v2/models/ensemble/ready"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 30s
+
+  perf:
+    image: nvcr.io/nvidia/tritonserver:25.08-py3-sdk
+    profiles: [benchmark]
+    depends_on:
+      triton:
+        condition: service_healthy
+    volumes:
+      - ./inputs.json:/inputs.json:ro
+      - ./report:/report
+    working_dir: /report
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        perf_analyzer -m ensemble -i http -u triton:8000 -b 1 --input-data /inputs.json \
+          --concurrency-range 1 --request-count=10
+        exec perf_analyzer -m ensemble -i http -u triton:8000 -b 1 --input-data /inputs.json \
+          --concurrency-range 1:4:3 --percentile=95 -f results.csv

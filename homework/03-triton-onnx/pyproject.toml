@@ -1,0 +1,17 @@
+[project]
+name = "03-triton-onnx"
+version = "0.1.0"
+description = "MobileNetV3 Small image embeddings with ONNX Runtime and Triton"
+readme = "report/README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "onnx>=1.18",
+    "onnxruntime>=1.22",
+    "onnxscript>=0.3",
+    "pillow==13.0.0",
+    "timm>=1.0.22",
+    "torch>=2.8",
+    "torchvision>=0.23",
+    "ultralytics-thop>=2.0.16",
+]
