@@ -1,2 +1,5 @@
 assets/model/
 assets/.download/
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
