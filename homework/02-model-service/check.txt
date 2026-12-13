@@ -1,0 +1,20 @@
+Debian 12 x86-64, Docker 20.10.24
+Инструменты Python 3.13.11, образ сервиса Python 3.13.12
+
+Model download OK; all SHA-256 match
+9 passed in 12.40s
+28 passed, 1 warning in 10.06s
+Image sha256:c1f3c87db133d1fefb645ab8da72451e6bc03f947df45b4ca6a1b5ff2e00b824 size=1247766660
+/hw2-http /models type=bind name= rw=false /logs type=volume name=hw2-logs rw=true
+/hw2-grpc /models type=bind name= rw=false /logs type=volume name=hw2-logs rw=true
+{"ready":true,"model_version":"smolvlm-256m-7e3e67edbbed-caption-v1"}
+gRPC ready model_version=smolvlm-256m-7e3e67edbbed-caption-v1
+cats-default: In this image we can see two cats on the couch.
+bee-24: In this image there are flowers and plants.
+candy-24: In this image we can see a hand with some objects on it.
+cats-one-token: In
+OK: 4 captions × Python/HTTP/gRPC; 6 shared invalid inputs + invalid HTTP base64
+OSError: [Errno 30] Read-only file system: '/models/write-probe'
+Before: {"time": 1796454167.0217993, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "6720822e7af4486daa8421fe35dbd3fc", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+After: {"time": 1796454167.0217993, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "6720822e7af4486daa8421fe35dbd3fc", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+FileNotFoundError: Model files missing in /models

@@ -2,11 +2,13 @@
 
 import base64
 import hashlib
+from io import BytesIO
 
 import grpc
 import pytest
 from fastapi.testclient import TestClient
 from model import DEFAULT_ASSETS
+from PIL import Image
 
 
 class RecordingRunner:
@@ -147,3 +149,34 @@ def test_http_prediction(http, tokens):
 def test_http_invalid_image(http, text):
     client, _ = http
     assert client.post("/predict", json={"image_base64": text}).status_code == 422
+
+
+def test_http_accepts_png_at_pixel_limit(http):
+    client, runner = http
+    output = BytesIO()
+    Image.new("RGB", (2048, 512)).save(output, format="PNG")
+    image = output.getvalue()
+    encoded = base64.b64encode(image).decode("ascii")
+
+    response = client.post("/predict", json={"image_base64": encoded})
+
+    assert response.status_code == 200
+    assert runner.last_request.image == image
+    assert response.json()["image_sha256"] == hashlib.sha256(image).hexdigest()
+
+
+def test_http_rejects_png_with_invalid_crc(http):
+    client, runner = http
+    output = BytesIO()
+    Image.new("RGB", (2, 2)).save(output, format="PNG")
+    image = bytearray(output.getvalue())
+    chunk_type = image.index(b"IDAT")
+    chunk_length = int.from_bytes(image[chunk_type - 4 : chunk_type], "big")
+    crc_offset = chunk_type + 4 + chunk_length
+    image[crc_offset] ^= 1
+    encoded = base64.b64encode(image).decode("ascii")
+
+    response = client.post("/predict", json={"image_base64": encoded})
+
+    assert response.status_code == 422
+    assert not hasattr(runner, "last_request")
