@@ -1,0 +1,9 @@
+torch==2.10.0
+torchvision==0.25.0
+timm==1.0.24
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxscript==0.7.2
+ultralytics-thop==2.2.5
+numpy==2.5.5
+Pillow==13.0.0

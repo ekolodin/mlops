@@ -1,0 +1,16 @@
+services:
+  triton:
+    build: .
+    command: tritonserver --model-repository=/models --exit-on-error=true
+    ports:
+      - "127.0.0.1:18083:8000"
+    shm_size: 256mb
+    volumes:
+      - ./model_repository:/models:ro
+  perf:
+    image: nvcr.io/nvidia/tritonserver:25.08-py3-sdk
+    profiles: [benchmark]
+    working_dir: /work
+    volumes:
+      - .:/work
+    entrypoint: [perf_analyzer]
