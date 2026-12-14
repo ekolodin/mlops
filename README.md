@@ -22,6 +22,8 @@ Python, Git и основами машинного обучения.
 | 05  | [Автоматизация и масштабирование ML-процессов](05-automation-scaling/README.md)  | [Слайды](05-automation-scaling/slides/slides.pdf) · [Практика: Docker и Airflow](05-automation-scaling/practice/README.md)                                                                                  |
 | 06  | NVIDIA GPU и CUDA | [Слайды](06-nvidia-cuda/slides/slides.pdf) |
 | 07  | Интеграция и оптимизация с ONNX и TensorRT | [Слайды](07-onnx-tensorrt/slides/slides.pdf) |
+| 08 | NVIDIA Triton Inference Server | [Слайды](08-triton-inference-server/slides/slides.pdf) · [Практика](08-triton-inference-server/practice/README.md) |
+| 09 | Приближённый поиск соседей | [Слайды](09-ann/slides/slides.pdf) · [Практика](09-ann/practice/README.md) |
 
 
 Дальнейшие темы будут добавляться постепенно.
@@ -33,6 +35,7 @@ Python, Git и основами машинного обучения.
 | --- | --------------------------------------------------------------- | ----------------------------------------------------- |
 | 01  | [Python-пакет с C++-биндингами](homework/01-bindings/README.md) | pybind11, CMake, wheel, чистый env и тесты; 13 баллов |
 | 02 | [Модель как сервис: Docker и gRPC](homework/02-model-service/README.md) | Docker, bind mount, volume, gRPC/Protobuf; сдал / не сдал |
+| 03 | [Модель в ONNX и NVIDIA Triton](homework/03-triton-onnx/README.md) | Экспорт, арифметическая интенсивность, ансамбль и нагрузочный тест. Сдал / не сдал |
 
 
 ДЗ-1 — отдельная работа после первой темы; для него нужны основы C++и компилятор C++17.
@@ -47,6 +50,6 @@ Python, Git и основами машинного обучения.
 | --------- | -------------------------- |
 | [ДЗ-1](homework/01-bindings/README.md) | 2                          |
 | ДЗ-2      | 2                          |
-| ДЗ-3      | 2                          |
+| [ДЗ-3](homework/03-triton-onnx/README.md) | 2                          |
 | [Проект: сервис поиска похожих объектов](project/README.md) | 4                          |
 | **Всего** | **10**                     |
