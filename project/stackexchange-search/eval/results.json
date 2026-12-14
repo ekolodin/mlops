@@ -1,0 +1,1830 @@
+{
+  "summary": {
+    "queries": 50,
+    "hit_at_5": 0.58,
+    "hits": 29,
+    "primary_hit_at_5": 0.48,
+    "primary_hits": 24,
+    "hit_at_1": 0.34
+  },
+  "results": [
+    {
+      "query_id": "q01",
+      "query": "How to download and install a .deb file",
+      "primary_id": 80116,
+      "expected_ids": [
+        80116
+      ],
+      "why_expected": "Ubuntu (Ask Ubuntu). Оба вопроса о том, как установить скачанный пакет: .deb — это и есть «downloaded software package», цель спрашивает то же через терминал (dpkg -i / apt install ./file.deb).",
+      "neighbor_ids": [
+        22382,
+        77760,
+        12254,
+        1688,
+        63624
+      ],
+      "scores": [
+        0.8825,
+        0.7427,
+        0.6867,
+        0.6626,
+        0.6462
+      ],
+      "neighbor_titles": [
+        "How do I install a .deb file via the command line?",
+        "Installing a .deb package in home directory",
+        "Easy way to install a .deb package without aptitude or synaptic?",
+        "I cannot install deb files with the software centre. What are the immediate workarounds?",
+        "How to turn packages with an install.sh into a .deb file?"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q02",
+      "query": "How do I find the MGF for this function? Completely lost...",
+      "primary_id": 93381,
+      "expected_ids": [
+        93381
+      ],
+      "why_expected": "Математика. Автор запроса не может найти производящую функцию моментов (MGF) для своей плотности; функция из вопроса — плотность распределения Лапласа, цель — ровно MGF распределения Лапласа.",
+      "neighbor_ids": [
+        55876,
+        39260,
+        4953,
+        26498,
+        93381
+      ],
+      "scores": [
+        0.6707,
+        0.5973,
+        0.592,
+        0.5081,
+        0.4959
+      ],
+      "neighbor_titles": [
+        "Get Characteristic Function from MGF?",
+        "Simplifying MGF of sum of bernoulli",
+        "Moment generating function (MGF) of the ratio distribution $\\displaystyle\\frac{X}{Y}$",
+        "Moment Generating Function for values $t \\neq 0$",
+        "What is the moment generating function of the Laplace distribution?"
+      ],
+      "hit": true,
+      "first_hit_rank": 5,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q03",
+      "query": "How to POST API URL with parameters to Instagram API",
+      "primary_id": 97724,
+      "expected_ids": [
+        97724
+      ],
+      "why_expected": "Stack Overflow, iOS. Запрос — как отправить POST с параметрами к Instagram API; это частный случай общей задачи цели: отправить HTTP POST из iOS-приложения (NSURLRequest/URLSession).",
+      "neighbor_ids": [
+        6407,
+        11394,
+        93905,
+        66554,
+        15781
+      ],
+      "scores": [
+        0.7647,
+        0.5938,
+        0.5677,
+        0.5539,
+        0.54
+      ],
+      "neighbor_titles": [
+        "Instagram Real-Time API Callback URL Escaping",
+        "Node.js Instagram APISubscriptionError",
+        "The comments I am retrieving when using the Instagram API are returning 'undefined'",
+        "Pulling Instagram images to my app",
+        "How to overwrite CSS from Instagram API"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q04",
+      "query": "How to write y i = β 0 + β 1 x i + β 2 x 2 i + e i in Latex code?",
+      "primary_id": 27677,
+      "expected_ids": [
+        27677
+      ],
+      "why_expected": "TeX.SE. Автор не знает, как набрать формулу регрессии с индексами и греческими буквами; вопрос закрыт как дубликат вводного: где учить основы LaTeX (математический режим, _ и ^, \\beta).",
+      "neighbor_ids": [
+        78339,
+        2651,
+        79503,
+        37759,
+        97899
+      ],
+      "scores": [
+        0.5103,
+        0.4976,
+        0.4948,
+        0.4846,
+        0.4764
+      ],
+      "neighbor_titles": [
+        "How would I write this in matrix form?",
+        "Formula to calculate beta matrix in multivariate analysis",
+        "Systems of linear equations to calculate $\\alpha$ and $\\beta$",
+        "How to write a matrix like this",
+        "How do I write x like this? (vector, linear algebra)"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q05",
+      "query": "How many stickers do I need to complete my FIFA Panini album?",
+      "primary_id": 49972,
+      "expected_ids": [
+        18444,
+        49972
+      ],
+      "why_expected": "Математика. Сколько наклеек нужно купить, чтобы собрать альбом Panini, — классическая задача о собирателе купонов; оба ожидаемых заголовка формулируют её же: сколько раз тянуть из n предметов, чтобы каждый выпал хотя бы раз (вероятность собрать полный набор карточек).",
+      "neighbor_ids": [
+        11026,
+        8334,
+        36431,
+        74079,
+        59630
+      ],
+      "scores": [
+        0.7894,
+        0.7032,
+        0.4159,
+        0.4159,
+        0.4127
+      ],
+      "neighbor_titles": [
+        "Number of necessary stickers to complete a sticker album",
+        "Average number of stickers to complete an album",
+        "combinatorics. how many options to make a ticket?",
+        "How are the total possible trophies awarded determined?",
+        "How many times do I need to collect sets of Steam Trading cards?"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q06",
+      "query": "Why are surds put on the numerator in the final answer when it is a fraction.",
+      "primary_id": 44492,
+      "expected_ids": [
+        44492
+      ],
+      "why_expected": "Математика. «Surds on the numerator» — это и есть избавление от иррациональности в знаменателе; цель спрашивает ровно «зачем рационализировать знаменатель».",
+      "neighbor_ids": [
+        44492,
+        56147,
+        36226,
+        24598,
+        84495
+      ],
+      "scores": [
+        0.6722,
+        0.6559,
+        0.6261,
+        0.6066,
+        0.5922
+      ],
+      "neighbor_titles": [
+        "Why rationalize the denominator?",
+        "fraction division understanding",
+        "another question on surds and how to use math symbols in this site",
+        "Whats wrong with this proof? Are laws of surds different for negative numbers?",
+        "Fractions and long division."
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q07",
+      "query": "Adding draft questions in one's account",
+      "primary_id": 95502,
+      "expected_ids": [
+        95502
+      ],
+      "why_expected": "Meta Stack Exchange. Оба — запрос функции: сохранять черновики вопросов в аккаунте. Цель — общий feature request про улучшение черновиков, запрос — его частный случай.",
+      "neighbor_ids": [
+        95502,
+        3120,
+        72997,
+        38317,
+        8560
+      ],
+      "scores": [
+        0.6998,
+        0.6289,
+        0.574,
+        0.5536,
+        0.5522
+      ],
+      "neighbor_titles": [
+        "Better drafts feature for questions",
+        "Drafting a question on new SE site, then linking accounts, does not recover the full draft",
+        "Share questions without automatically showing own account ID",
+        "Expand draft feature to allow multiple drafts",
+        "Answer draft is lost if you click to sign up"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q08",
+      "query": "Compound subject and verb agreement",
+      "primary_id": 5160,
+      "expected_ids": [
+        5160
+      ],
+      "why_expected": "English.SE. Согласование глагола с составным подлежащим; цель разбирает то же: единственное или множественное число глагола, если в подлежащем есть вставной элемент (with/as well as).",
+      "neighbor_ids": [
+        40652,
+        72952,
+        69623,
+        78214,
+        86900
+      ],
+      "scores": [
+        0.8251,
+        0.7757,
+        0.6958,
+        0.6371,
+        0.6338
+      ],
+      "neighbor_titles": [
+        "Compound subject whose parts are joined by \"and\" and verb agreement : when is the singular correct?",
+        "The subject of \"and\" in a compound statement",
+        "Subject Verb Agreement for of-phrase",
+        "Subject singular or plural?",
+        "Splitting the components of a compound verb"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q09",
+      "query": "How to add caption to a top-and-bottom wrapped image?",
+      "primary_id": 72010,
+      "expected_ids": [
+        72010
+      ],
+      "why_expected": "Super User, Microsoft Word. Обтекание «сверху и снизу» и подпись к картинке в документе; цель — как вставить изображение в двухколоночную страницу Word, ответ тот же (обтекание и надпись/caption).",
+      "neighbor_ids": [
+        71086,
+        83315,
+        77,
+        77935,
+        50176
+      ],
+      "scores": [
+        0.6305,
+        0.6085,
+        0.6051,
+        0.5906,
+        0.5884
+      ],
+      "neighbor_titles": [
+        "Adding captions to sub-figures",
+        "Can we get a way to wrap text around images?",
+        "Wrapimage inside list",
+        "Caption on the side of a figure",
+        "Top-aligned subfigure with bottom-aligned caption"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q10",
+      "query": "How can I to save Apps state after it is garbage collected?",
+      "primary_id": 24958,
+      "expected_ids": [
+        24958
+      ],
+      "why_expected": "Stack Overflow, Android. Сохранить состояние приложения, когда система уничтожает Activity, — канонический вопрос про onSaveInstanceState; цель — именно он.",
+      "neighbor_ids": [
+        1156,
+        86502,
+        24958,
+        16069,
+        95869
+      ],
+      "scores": [
+        0.6179,
+        0.6178,
+        0.5959,
+        0.5625,
+        0.5553
+      ],
+      "neighbor_titles": [
+        "How to save an activity's state?",
+        "Apps retaining data after being deleted",
+        "How to save an activity state using save instance state?",
+        "How to restart all data on an app?",
+        "How to auto restart a crashed app?"
+      ],
+      "hit": true,
+      "first_hit_rank": 3,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q11",
+      "query": "What is a non-manifold vertex?",
+      "primary_id": 4876,
+      "expected_ids": [
+        4876
+      ],
+      "why_expected": "Blender.SE. Что такое non-manifold вершина — частный случай вопроса цели о non-manifold геометрии вообще.",
+      "neighbor_ids": [
+        4876,
+        18756,
+        57764,
+        40344,
+        63112
+      ],
+      "scores": [
+        0.7897,
+        0.5668,
+        0.5307,
+        0.5071,
+        0.5057
+      ],
+      "neighbor_titles": [
+        "What is non-manifold geometry?",
+        "Intuition of a non-differentiable function graph as a differentiable manifold?",
+        "Blender Non-Planar geometry meaning",
+        "What is vertex and edge shading?",
+        "example of a non differentiable manifold"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q12",
+      "query": "Installing Broadcom Wireless Drivers",
+      "primary_id": 446,
+      "expected_ids": [
+        446,
+        2084,
+        3061,
+        4464,
+        9559,
+        9760,
+        10826,
+        12588,
+        13452,
+        15254,
+        15459,
+        16223,
+        17479,
+        17991,
+        18057,
+        20208,
+        20296,
+        22029,
+        22322,
+        22441,
+        25289,
+        26746,
+        27982,
+        28723,
+        30682,
+        31265,
+        32018,
+        32270,
+        33230,
+        33551,
+        35194,
+        39868,
+        40251,
+        44805,
+        45057,
+        46348,
+        46743,
+        47659,
+        49016,
+        50141,
+        51554,
+        52253,
+        52526,
+        53552,
+        53600,
+        53750,
+        54155,
+        54934,
+        55228,
+        57550,
+        61724,
+        61819,
+        62371,
+        62773,
+        63612,
+        64455,
+        66031,
+        66179,
+        66451,
+        66721,
+        67186,
+        67623,
+        67907,
+        69978,
+        71000,
+        75212,
+        75712,
+        76001,
+        78496,
+        79191,
+        79795,
+        82055,
+        84079,
+        85603,
+        88415,
+        91344,
+        93563,
+        94290,
+        94327,
+        94349,
+        94596,
+        95621,
+        96337,
+        97675
+      ],
+      "why_expected": "Ask Ubuntu. Установка драйвера Broadcom Wi-Fi; все 84 ожидаемых заголовка закрыты как дубликаты одного канонического вопроса о Broadcom (адаптер не найден, BCM4306/43142, нет Wi-Fi на конкретном ноутбуке). Основная цель — Wi-Fi адаптер не найден на Acer Aspire с чипом Broadcom.",
+      "neighbor_ids": [
+        93563,
+        51554,
+        39571,
+        87615,
+        94290
+      ],
+      "scores": [
+        0.8145,
+        0.777,
+        0.7763,
+        0.7255,
+        0.7208
+      ],
+      "neighbor_titles": [
+        "Cannot install Broadcom wireless driver on Ubuntu 12.04",
+        "Broadcom wireless problem",
+        "Cannot install Broadcom STA wireless driver",
+        "broadcom 4233 drivers unable to install",
+        "I need to install a driver for broadcom BCM 43142 offline"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q13",
+      "query": "Is there a list of Open Source tool alternatives for ArcGIS tools?",
+      "primary_id": 26921,
+      "expected_ids": [
+        26921
+      ],
+      "why_expected": "GIS.SE. Оба вопроса — список свободных (open source / FOSS) аналогов продуктов ArcGIS.",
+      "neighbor_ids": [
+        11954,
+        76622,
+        49635,
+        47961,
+        91362
+      ],
+      "scores": [
+        0.6199,
+        0.5963,
+        0.5909,
+        0.5747,
+        0.5566
+      ],
+      "neighbor_titles": [
+        "Development Tools",
+        "Where can I ask \"Find a tool\"-Questions?",
+        "Ubuntu what free tools packages available for making professional software mockups?",
+        "package development tools",
+        "What developer text editors are available for Ubuntu?"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q14",
+      "query": "How do threads work in Python, and what are common Python-threading specific pitfalls?",
+      "primary_id": 12677,
+      "expected_ids": [
+        12677
+      ],
+      "why_expected": "Stack Overflow, Python. Как работают потоки и какие у них подводные камни — главный подводный камень GIL; цель спрашивает, правда ли, что Python выполняет только один поток параллельно (GIL).",
+      "neighbor_ids": [
+        22913,
+        16113,
+        71433,
+        60384,
+        51348
+      ],
+      "scores": [
+        0.8595,
+        0.8592,
+        0.8369,
+        0.7498,
+        0.6815
+      ],
+      "neighbor_titles": [
+        "Trying to understand threading in python",
+        "Threading in Python",
+        "Python Threaded Vs Non Threaded",
+        "Multithreading programming with python",
+        "Profiling of Python threads"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q15",
+      "query": "Should the noun after \"any\" be singular or plural?",
+      "primary_id": 18830,
+      "expected_ids": [
+        18830,
+        40577
+      ],
+      "why_expected": "English.SE. Единственное или множественное число после «any»; ожидаемые заголовки спрашивают то же — «any» с единственным или множественным числом, в т. ч. с предложной группой во множественном числе.",
+      "neighbor_ids": [
+        67652,
+        44147,
+        40577,
+        78644,
+        18830
+      ],
+      "scores": [
+        0.9503,
+        0.9014,
+        0.8667,
+        0.8094,
+        0.75
+      ],
+      "neighbor_titles": [
+        "Plural or singular? After the word \"any\"",
+        "Do we use singular or plural countable noun with word \"Any\"?",
+        "Are we to use any with plurals or singulars?",
+        "Do we use 'any' with a countable noun?",
+        "When ANY is modified by a prepositional phrase that is plural, is the verb singular or plural?"
+      ],
+      "hit": true,
+      "first_hit_rank": 3,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q16",
+      "query": "Paper white and mirror not why?",
+      "primary_id": 70360,
+      "expected_ids": [
+        70360
+      ],
+      "why_expected": "Physics.SE. Запрос (с ошибками) — почему белая бумага не отражает как зеркало; цель — разница между белым предметом и зеркалом (диффузное и зеркальное отражение).",
+      "neighbor_ids": [
+        70360,
+        22748,
+        99830,
+        42346,
+        45028
+      ],
+      "scores": [
+        0.691,
+        0.5752,
+        0.5573,
+        0.5524,
+        0.5446
+      ],
+      "neighbor_titles": [
+        "What is the difference between a white object and a mirror?",
+        "What does it mean that image if formed in front of mirror",
+        "Why is this reflection incorect?",
+        "Why are mirror images flipped horizontally but not vertically?",
+        "Why does reflection occur on transparent materials?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q17",
+      "query": "grouping tables and horizontally showing?",
+      "primary_id": 56198,
+      "expected_ids": [
+        56198
+      ],
+      "why_expected": "TeX.SE. Сгруппировать таблицы и показать их по горизонтали — то же, что поставить две таблицы рядом (minipage/subfigure), как спрашивает цель.",
+      "neighbor_ids": [
+        10572,
+        28477,
+        45873,
+        70776,
+        44956
+      ],
+      "scores": [
+        0.6632,
+        0.6551,
+        0.5892,
+        0.5853,
+        0.5808
+      ],
+      "neighbor_titles": [
+        "Three tables side by side",
+        "How to design tables to be side by side",
+        "How to make an horizontally large table fit into the output?",
+        "How can I group several rows from my database?",
+        "Group By Multiple Columns"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q18",
+      "query": "Add new versions (copies) of Javascript objects to Array with different values?",
+      "primary_id": 88160,
+      "expected_ids": [
+        88160
+      ],
+      "why_expected": "Stack Overflow, JavaScript. Добавлять в массив копии объекта с разными значениями не получается, потому что копируется ссылка; нужен глубокий клон — канонический вопрос цели.",
+      "neighbor_ids": [
+        90061,
+        65188,
+        89250,
+        79469,
+        67187
+      ],
+      "scores": [
+        0.7617,
+        0.7313,
+        0.7115,
+        0.6709,
+        0.6474
+      ],
+      "neighbor_titles": [
+        "How to clone array of object by value and not by reference in javascript",
+        "Copying an array of objects into another array in javascript",
+        "Clone an array and make it unique - Javascript",
+        "JavaScript: How to make a copy of a object?",
+        "Reduce Javascript array of objects to just object"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q19",
+      "query": "Is $[0,1]$ a countable disjoint union of closed sets?",
+      "primary_id": 76524,
+      "expected_ids": [
+        76524
+      ],
+      "why_expected": "Математика. Можно ли представить [0,1] как счётное дизъюнктное объединение замкнутых множеств; цель — почему отрезок нельзя разбить на счётное число непересекающихся замкнутых отрезков (теорема Серпинского).",
+      "neighbor_ids": [
+        17501,
+        77291,
+        33046,
+        81991,
+        32030
+      ],
+      "scores": [
+        0.8401,
+        0.6978,
+        0.66,
+        0.6398,
+        0.6116
+      ],
+      "neighbor_titles": [
+        "Is $[0,1]$ a union of family of disjoint closed intervals?",
+        "the closed interval [0,1] ( with the usual topology)",
+        "Countable closed sets",
+        "Prove that $\\bigcup_{n \\in \\Bbb{N}} [1/n,1] = (0,1]$.",
+        "Closed set as a countable intersection of open sets"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q20",
+      "query": "Native Youtube app suddenly stopped working on iPad 1",
+      "primary_id": 99948,
+      "expected_ids": [
+        99948
+      ],
+      "why_expected": "Ask Different (Apple). Одна и та же проблема: приложение YouTube на iPad 1 перестало работать (устаревшее приложение после обновления API).",
+      "neighbor_ids": [
+        99948,
+        24722,
+        82050,
+        11688,
+        17318
+      ],
+      "scores": [
+        0.9055,
+        0.5603,
+        0.5554,
+        0.5463,
+        0.5416
+      ],
+      "neighbor_titles": [
+        "YouTube app on iPad 1 stopped working again (Error : App is out dated)",
+        "iPhone SDK Custom Video Player with YouTube",
+        "YouTube Video not playing in WebView",
+        "Youtube embedded video: autoplay feature not working in iphone",
+        "Stack Exchange iOS app not working?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q21",
+      "query": "Bug in Mathematica TeXForm generating \\left\\left",
+      "primary_id": 6507,
+      "expected_ids": [
+        6507
+      ],
+      "why_expected": "Mathematica.SE. TeXForm порождает некорректный TeX (\\left\\left) — та же известная ошибка, что в цели: TeXForm от Abs[a^n] даёт невалидный TeX.",
+      "neighbor_ids": [
+        99916,
+        94727,
+        90205,
+        13979,
+        3861
+      ],
+      "scores": [
+        0.6365,
+        0.5773,
+        0.5741,
+        0.5635,
+        0.5465
+      ],
+      "neighbor_titles": [
+        "\\left( adds space",
+        "Which library contains \\left(?",
+        "how to use \\left and \\right in latex",
+        "Is it ever bad to use \\left and \\right?",
+        "Using \\left( \\right) in different lines in align environment"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q22",
+      "query": "\\includegraphics PDF, color problem",
+      "primary_id": 40760,
+      "expected_ids": [
+        40760
+      ],
+      "why_expected": "TeX.SE. После вставки PDF через \\includegraphics меняется отрисовка (цвет, обычный текст выглядит жирным); цель описывает тот же эффект: вставленный PDF меняет отрисовку текста на странице.",
+      "neighbor_ids": [
+        64062,
+        39955,
+        44550,
+        39195,
+        9363
+      ],
+      "scores": [
+        0.595,
+        0.5713,
+        0.5556,
+        0.5404,
+        0.5357
+      ],
+      "neighbor_titles": [
+        "RGB color changed between .tex and .pdf (TikZ)",
+        "Change background colour for PDF when Viewing",
+        "\\includegraphics renders my pdf at the right side of the page (exceeds page bounds)",
+        "PDF in CMYK or RGB color space",
+        "Wrong colors while printing from Illustrator"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q23",
+      "query": "Center of a free product",
+      "primary_id": 25347,
+      "expected_ids": [
+        25347
+      ],
+      "why_expected": "Математика. Одинаковый вопрос: центр свободного произведения групп.",
+      "neighbor_ids": [
+        25347,
+        20107,
+        46842,
+        95640,
+        16548
+      ],
+      "scores": [
+        0.8097,
+        0.5739,
+        0.5438,
+        0.5323,
+        0.5193
+      ],
+      "neighbor_titles": [
+        "center of free product of groups",
+        "How the center of a non-cyclic free Group is trivial?",
+        "Center Equation",
+        "To center or not to center?",
+        "Centering not working?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q24",
+      "query": "Exam question: Showing $z = \\left(\\frac{1 +z}{\\left|1 + z\\right|} \\right)^2$ for $z\\in\\mathbb{C}$ and $\\left| z \\right| = 1$",
+      "primary_id": 83952,
+      "expected_ids": [
+        83952
+      ],
+      "why_expected": "Математика. Одна и та же задача: для комплексного z с |z| = 1, z ≠ −1 доказать, что ((1+z)/|1+z|)^2 = z.",
+      "neighbor_ids": [
+        83952,
+        101,
+        63846,
+        91131,
+        37103
+      ],
+      "scores": [
+        0.8696,
+        0.7559,
+        0.725,
+        0.689,
+        0.6883
+      ],
+      "neighbor_titles": [
+        "Suppose $z \\neq -1$ is a complex number of norm 1. Prove that $(\\frac{1+z}{|1+z|})^2 =z $",
+        "How can I show that $\\frac{1}{1+|z|^2}$ isn't analytic at $z=1$?",
+        "$f(z)=\\frac{z}{1+|z|} $ Is 1-1?",
+        "Find a set of complex numbers for equation $2|z|<|1+z^2|$ and draw it",
+        "residue of $\\frac{1}{1+z^{2}}$"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q25",
+      "query": "C++ template undefined reference in header file",
+      "primary_id": 59430,
+      "expected_ids": [
+        59430
+      ],
+      "why_expected": "Stack Overflow, C++. Ошибка «undefined reference» у шаблона, определённого в .cpp, — следствие правила из цели: шаблоны нужно реализовывать в заголовочном файле.",
+      "neighbor_ids": [
+        12832,
+        74233,
+        66135,
+        70466,
+        30620
+      ],
+      "scores": [
+        0.8802,
+        0.8377,
+        0.8342,
+        0.8321,
+        0.8293
+      ],
+      "neighbor_titles": [
+        "C++ Undefined Reference Error for a template class",
+        "C++ template error \"Undefined reference to\" and \"Expected a type, got\"",
+        "C++: Undefined reference to (template constructor)",
+        "Undefined reference when using template",
+        "undefined reference (templates)"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q26",
+      "query": "Does java define string as null terminated?",
+      "primary_id": 24176,
+      "expected_ids": [
+        24176
+      ],
+      "why_expected": "Stack Overflow, Java. Оба спрашивают, завершается ли String в Java нулевым символом, как в C.",
+      "neighbor_ids": [
+        74496,
+        60524,
+        24176,
+        83789,
+        75619
+      ],
+      "scores": [
+        0.7707,
+        0.739,
+        0.7242,
+        0.6955,
+        0.6842
+      ],
+      "neighbor_titles": [
+        "What is null :Java?",
+        "Why can I throw null in Java?",
+        "how string terminates in java?",
+        "Why is \"throw null\" not creating a compilation error in Java?",
+        "How to check a string against null in java?"
+      ],
+      "hit": true,
+      "first_hit_rank": 3,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q27",
+      "query": "Are there wavefunctions that don't get more localized as we go backwards in time?",
+      "primary_id": 22480,
+      "expected_ids": [
+        22480
+      ],
+      "why_expected": "Physics.SE. Может ли волновой пакет свободной частицы сужаться (становиться локализованнее при обратном ходе времени); цель — может ли Δx свободного волнового пакета убывать в какой-то момент.",
+      "neighbor_ids": [
+        78640,
+        22372,
+        54272,
+        9421,
+        54219
+      ],
+      "scores": [
+        0.546,
+        0.5052,
+        0.4933,
+        0.4871,
+        0.4755
+      ],
+      "neighbor_titles": [
+        "Quantum Mechanics and Direction of time",
+        "Can I get turned around backwards in time?",
+        "Is anti-matter matter going backwards in time?",
+        "Is there an observable of time?",
+        "Can the wave function of a particle be any function?"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q28",
+      "query": "Random printing order for System.out & System.err calls",
+      "primary_id": 5569,
+      "expected_ids": [
+        5569
+      ],
+      "why_expected": "Stack Overflow, Java. Почему вывод System.out и System.err перемешивается — та же проблема, что в цели (разные потоки и буферизация).",
+      "neighbor_ids": [
+        5569,
+        99475,
+        47559,
+        64816,
+        48687
+      ],
+      "scores": [
+        0.6809,
+        0.51,
+        0.5031,
+        0.4978,
+        0.482
+      ],
+      "neighbor_titles": [
+        "System.out.println and System.err.println out of order",
+        "Strange printf behaviour?",
+        "Console printing out too many times",
+        "I want to print a random number every second , but nothing comes up?",
+        "Print random integers without duplicates"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q29",
+      "query": "Very slow boot up Ubuntu 18.04",
+      "primary_id": 91849,
+      "expected_ids": [
+        91849
+      ],
+      "why_expected": "Ask Ubuntu. Медленная загрузка Ubuntu 18.04; цель — что за сервисы dev-loop запускаются при загрузке: это loop-устройства snap-пакетов, известная причина медленной загрузки 18.04.",
+      "neighbor_ids": [
+        50695,
+        41253,
+        97384,
+        97988,
+        65065
+      ],
+      "scores": [
+        0.9652,
+        0.9629,
+        0.9493,
+        0.8881,
+        0.8881
+      ],
+      "neighbor_titles": [
+        "Ubuntu 18.04 very slow in boot",
+        "Very slow boot on Ubuntu 18.04 (no changes made prior to this)",
+        "Slow boot in Ubuntu 18.10",
+        "Ubuntu 18.04 LTS booting very slow after recent update",
+        "Ubuntu 18.04.2 LTS boots slow"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q30",
+      "query": "Loading bar in Backbone",
+      "primary_id": 46629,
+      "expected_ids": [
+        46629
+      ],
+      "why_expected": "Stack Overflow, Backbone.js. Индикатор загрузки в Backbone; цель — сообщение о загрузке в Backbone (с Backfire): показать индикатор, пока коллекция загружает данные.",
+      "neighbor_ids": [
+        46629,
+        46423,
+        7630,
+        40431,
+        36850
+      ],
+      "scores": [
+        0.6364,
+        0.5283,
+        0.5155,
+        0.4299,
+        0.4192
+      ],
+      "neighbor_titles": [
+        "Loading message with Backfire and Backbone",
+        "Backbone Object render has no method apply - issue with bind",
+        "Refresh BackboneJS on with same URL hash?",
+        "jQuery load() function doesn't load everything",
+        "loading method based on URL"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q31",
+      "query": "How many elements does the ring $ℤ[X]/(X^2-3,2X-4)$ have? Describe the structure of this ring.",
+      "primary_id": 79073,
+      "expected_ids": [
+        79073
+      ],
+      "why_expected": "Математика. Описать фактор-кольцо Z[x]/(x²−3, 2x∓4); вопросы отличаются знаком у 2x±4, но это одна и та же задача и один метод: в обоих случаях из соотношений следует 2 = 0, и кольцо равно F₂[x]/(x²+1) — 4 элемента.",
+      "neighbor_ids": [
+        79073,
+        92416,
+        78767,
+        23160,
+        20509
+      ],
+      "scores": [
+        0.7945,
+        0.6776,
+        0.6673,
+        0.6639,
+        0.6557
+      ],
+      "neighbor_titles": [
+        "Identify $\\mathbb{Z}[x]/(x^2-3,2x+4)$.",
+        "The number of ideals in the quotient ring $\\mathbb R[x]/\\langle x^2-3x+2 \\rangle$",
+        "Number of elements in the quotient ring $\\mathbb{Z}_6 [x]/\\langle 2x +4\\rangle$",
+        "Quotient ring $\\mathbb{Z}[x]/(2x)$",
+        "Find all ideals of $\\mathbb R[x] / \\langle x^2-3x+2\\rangle$"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q32",
+      "query": "What are the technical challenges to store electricity from lightning strikes?",
+      "primary_id": 98278,
+      "expected_ids": [
+        98278
+      ],
+      "why_expected": "Physics/Electrical Engineering. Оба про то, как запасти энергию молнии: технические проблемы и какой конденсатор смог бы её принять и удержать.",
+      "neighbor_ids": [
+        42353,
+        98278,
+        49738,
+        64494,
+        92598
+      ],
+      "scores": [
+        0.589,
+        0.5859,
+        0.5291,
+        0.5198,
+        0.4612
+      ],
+      "neighbor_titles": [
+        "Can the lightning be captured and used as power source?",
+        "What kind of capacitor could build up, and maintain a charge acquired from lightning?",
+        "How do electrons move in a lightning strike?",
+        "What causes charge buildup in a cloud before a lightning storm?",
+        "Why do we still use high voltage at home (on sockets) in the 21st century?"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q33",
+      "query": "How do I sort a dictionary by value?",
+      "primary_id": 91623,
+      "expected_ids": [
+        10799,
+        59853,
+        67304,
+        77109,
+        79821,
+        80505,
+        87557,
+        91623,
+        97280
+      ],
+      "why_expected": "Stack Overflow, Python. Сортировка словаря по значению — канонический вопрос, к которому закрыты все 9 ожидаемых (сортировка dict, dict_items по значению, список словарей по ключу).",
+      "neighbor_ids": [
+        66877,
+        80505,
+        60215,
+        67304,
+        58870
+      ],
+      "scores": [
+        0.9693,
+        0.9237,
+        0.8853,
+        0.8498,
+        0.8394
+      ],
+      "neighbor_titles": [
+        "Sort dictionary by value",
+        "How do I sort a list of dictionaries by a value of the dictionary?",
+        "How to sort list with dictionary?",
+        "sorting instance of dict_items/sorting dictionary by value",
+        "Python sort dictionary using key"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q34",
+      "query": "PHP Session with an Incomplete Object",
+      "primary_id": 49568,
+      "expected_ids": [
+        49568
+      ],
+      "why_expected": "Stack Overflow, PHP. Объект в сессии превращается в __PHP_Incomplete_Class, потому что при unserialize класс ещё не загружен; цель — про serialize() и $_SESSION, тот же механизм.",
+      "neighbor_ids": [
+        35962,
+        35969,
+        35251,
+        92578,
+        63365
+      ],
+      "scores": [
+        0.8155,
+        0.721,
+        0.715,
+        0.6501,
+        0.6402
+      ],
+      "neighbor_titles": [
+        "PHP __PHP_Incomplete_Class Object with my $_SESSION data",
+        "End Session in PHP",
+        "PHP session seemingly not working",
+        "Using Drupal's session inside a PHP script",
+        "$_SESSION does not store"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q35",
+      "query": "Duplicated footnotes in long figure caption",
+      "primary_id": 94212,
+      "expected_ids": [
+        94212
+      ],
+      "why_expected": "TeX.SE. Сноска в длинной подписи к рисунку дублируется (подпись попадает и в список иллюстраций); цель — как правильно использовать \\footnote в \\caption.",
+      "neighbor_ids": [
+        16053,
+        94212,
+        28222,
+        69230,
+        86647
+      ],
+      "scores": [
+        0.7235,
+        0.681,
+        0.5593,
+        0.5512,
+        0.5323
+      ],
+      "neighbor_titles": [
+        "footnote in the figure caption (through \\footnotetext , footnotemark) does not appear in the same page as the figure",
+        "Using \\footnote in a figure's \\caption",
+        "Index entries duplicated for captions",
+        "bigfoot: footnotes appear on earlier page",
+        "Too many footnotes"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q36",
+      "query": "How do I free up more space in /boot?",
+      "primary_id": 29018,
+      "expected_ids": [
+        5313,
+        22833,
+        24654,
+        28056,
+        28433,
+        29018,
+        31240,
+        34446,
+        34912,
+        37314,
+        58650,
+        79136,
+        79960,
+        88299
+      ],
+      "why_expected": "Ask Ubuntu. Раздел /boot переполнен старыми ядрами; все 14 ожидаемых — дубликаты одного канонического вопроса (мало места в /boot, как очистить).",
+      "neighbor_ids": [
+        29018,
+        34446,
+        31748,
+        31240,
+        52986
+      ],
+      "scores": [
+        0.8386,
+        0.8382,
+        0.733,
+        0.7252,
+        0.7242
+      ],
+      "neighbor_titles": [
+        "Low space on /boot",
+        "Boot folder is almost full, how to give it more space?",
+        "How to give more space to Ubuntu in triple boot?",
+        "Out of disk space - /boot at 100%",
+        "Need to expand the size of /boot"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q37",
+      "query": "How to install Ubuntu on VirtualBox?",
+      "primary_id": 55756,
+      "expected_ids": [
+        55756,
+        99445
+      ],
+      "why_expected": "Ask Ubuntu. Как установить Ubuntu в VirtualBox; цель — Ubuntu в VirtualBox на Windows 8.1, второй ожидаемый — какую версию образа (32/64 бит) выбрать для такой установки.",
+      "neighbor_ids": [
+        98001,
+        47100,
+        47255,
+        98412,
+        59803
+      ],
+      "scores": [
+        0.8672,
+        0.8463,
+        0.8443,
+        0.7731,
+        0.7679
+      ],
+      "neighbor_titles": [
+        "How to install Virtual box on Ubuntu",
+        "Install ubuntu into virtual machine",
+        "How to install VirtualBox?",
+        "Installing Virtual Box",
+        "Create Ubuntu Installation from Virtual Machine?"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q38",
+      "query": "Did Mirri Maz Duur deliberately mistreat Drogo's wound?",
+      "primary_id": 69733,
+      "expected_ids": [
+        69733
+      ],
+      "why_expected": "SciFi.SE / Movies, «Песнь льда и пламени». Оба спрашивают, намеренно ли Мирри Маз Дуур навредила Кхалу Дрого (через рану).",
+      "neighbor_ids": [
+        69733,
+        61971,
+        62815,
+        31079,
+        43600
+      ],
+      "scores": [
+        0.8172,
+        0.389,
+        0.3668,
+        0.3551,
+        0.3512
+      ],
+      "neighbor_titles": [
+        "In the novel, did Mirri Maz Duur intentionally harm Khal Drogo and his unborn son?",
+        "Who is torturing Theon Greyjoy and why?",
+        "What was Voldemort doing during the events of Half Blood Prince?",
+        "What did Anna tell Mademoiselle at the end of the Martyrs (2008)?",
+        "What happened to Gendry?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q39",
+      "query": "Does the universe have a center?",
+      "primary_id": 61273,
+      "expected_ids": [
+        41359,
+        61273,
+        72785
+      ],
+      "why_expected": "Physics.SE. Есть ли у Вселенной центр; ожидаемые — почему каждый наблюдатель оказывается «в центре» и произошёл ли Большой взрыв в одной точке — тот же вопрос с разных сторон.",
+      "neighbor_ids": [
+        61273,
+        76109,
+        94845,
+        66297,
+        74569
+      ],
+      "scores": [
+        0.7099,
+        0.6762,
+        0.6564,
+        0.5609,
+        0.5537
+      ],
+      "neighbor_titles": [
+        "How is it possible for you to be at the centre of the universe wherever you are?",
+        "What's the word for \"believing one is the center of the universe\"?",
+        "What is the shape of the universe?",
+        "Does space have a structure?",
+        "Is the universe infinite?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q40",
+      "query": "Is Site Traffic Data Gone for Good After Fixing Previous Bug?",
+      "primary_id": 44233,
+      "expected_ids": [
+        44233
+      ],
+      "why_expected": "Meta Stack Overflow. Пропали данные о посещаемости сайта после исправления бага; цель — что случилось со статистикой сайта Stack Overflow.",
+      "neighbor_ids": [
+        44233,
+        38158,
+        2045,
+        35646,
+        69525
+      ],
+      "scores": [
+        0.5244,
+        0.4771,
+        0.42,
+        0.4139,
+        0.4117
+      ],
+      "neighbor_titles": [
+        "What's happened to the site statistics on Stack Overflow?",
+        "What is going to happen to my data after the upgrade?",
+        "why isn't this pulling data from 7 days back?",
+        "How do I get attention for old, unfixed bug reports and feature requests without official responses here on Meta?",
+        "Has Salesforce stopped cleaning up old debug logs?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q41",
+      "query": "Can Gandalf really turn Sam into 'something unnatural'",
+      "primary_id": 79670,
+      "expected_ids": [
+        79670
+      ],
+      "why_expected": "SciFi.SE, Толкин. Может ли Гэндальф действительно превратить Сэма во «что-то неестественное» — частный вопрос о том, какими силами обладает Гэндальф.",
+      "neighbor_ids": [
+        16528,
+        79670,
+        34135,
+        55712,
+        72762
+      ],
+      "scores": [
+        0.5422,
+        0.4998,
+        0.4879,
+        0.4848,
+        0.4443
+      ],
+      "neighbor_titles": [
+        "Why was Gandalf so emotional?",
+        "What are Gandalf's powers?",
+        "How did Sam remain unaffected by the ring's power?",
+        "Were Frodo and Sam friends before Gandalf task Sam to look after Frodo?",
+        "Did Gandalf have a teacher/mentor?"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q42",
+      "query": "How do I return the response from an asynchronous call?",
+      "primary_id": 4328,
+      "expected_ids": [
+        1755,
+        2467,
+        2643,
+        3281,
+        4328,
+        9711,
+        9945,
+        14689,
+        15275,
+        15757,
+        16761,
+        18209,
+        19045,
+        19481,
+        20672,
+        21060,
+        24555,
+        24895,
+        25704,
+        26883,
+        26896,
+        28729,
+        29394,
+        30397,
+        31716,
+        31827,
+        32381,
+        32792,
+        34760,
+        42903,
+        45402,
+        47402,
+        49533,
+        52041,
+        52111,
+        52422,
+        52673,
+        53302,
+        55570,
+        56843,
+        61056,
+        70516,
+        70766,
+        71566,
+        71997,
+        72374,
+        77010,
+        78168,
+        80330,
+        82601,
+        85806,
+        86476,
+        93711,
+        93816,
+        94732,
+        95671,
+        98150
+      ],
+      "why_expected": "Stack Overflow, JavaScript. Канонический вопрос про возврат результата асинхронного вызова; все 57 ожидаемых закрыты к нему (функция возвращает undefined, данные AJAX недоступны снаружи callback).",
+      "neighbor_ids": [
+        19406,
+        71997,
+        76159,
+        47402,
+        20672
+      ],
+      "scores": [
+        0.765,
+        0.7158,
+        0.6961,
+        0.6804,
+        0.6716
+      ],
+      "neighbor_titles": [
+        "How to get a return value from asynchronous function in Node.js?",
+        "Returning the response from an Jquery AJAX call",
+        "JS get caller function and re-execute it as async callback",
+        "Returning a value from callback function in Node.js",
+        "return AJAX callback return"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q43",
+      "query": "Should I get the Dungeon Master's Guide, the Player's Handbook, or the Monster Manual?",
+      "primary_id": 74205,
+      "expected_ids": [
+        74205
+      ],
+      "why_expected": "RPG.SE. Какую книгу D&D 5e купить первой; цель — что нужно, чтобы вести кампанию D&D 5e (какие из основных книг).",
+      "neighbor_ids": [
+        63919,
+        58152,
+        90666,
+        49625,
+        16667
+      ],
+      "scores": [
+        0.5101,
+        0.4927,
+        0.4869,
+        0.4691,
+        0.4661
+      ],
+      "neighbor_titles": [
+        "Which preposition should follow \"guide\" here, \"on,\" \"to,\" or \"for\"?",
+        "Recommend some advanced books on the standard model?",
+        "How to write a perfect style guide",
+        "Howto guides for absolute beginners",
+        "How do I quickly find the official errata for any book?"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q44",
+      "query": "Move Minecraft world from one PS4 to another",
+      "primary_id": 67184,
+      "expected_ids": [
+        67184
+      ],
+      "why_expected": "Arqade (Gaming). Одинаковый вопрос: перенести мир Minecraft с одной PS4 на другую.",
+      "neighbor_ids": [
+        67184,
+        7899,
+        42308,
+        9472,
+        99194
+      ],
+      "scores": [
+        0.9682,
+        0.6623,
+        0.6612,
+        0.6327,
+        0.5917
+      ],
+      "neighbor_titles": [
+        "Move minecraft world from ps4",
+        "How do I move a Minecraft saved world from my desktop to my server?",
+        "How do I move a world save onto my minecraft server?",
+        "Transferring locally built Minecraft world to a remote server?",
+        "I've lost my main Minecraft world, I have a backup of all my files of Minecraft on a USB just how do I get my world back?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q45",
+      "query": "Expandable/collapsible paragraphs in the compiled PDF file",
+      "primary_id": 13191,
+      "expected_ids": [
+        13191
+      ],
+      "why_expected": "TeX.SE. Сворачиваемые/разворачиваемые абзацы в итоговом PDF — то же, что fold/unfold разделов в PDF в цели.",
+      "neighbor_ids": [
+        13191,
+        23017,
+        3038,
+        54582,
+        36843
+      ],
+      "scores": [
+        0.6172,
+        0.5397,
+        0.4905,
+        0.4878,
+        0.4862
+      ],
+      "neighbor_titles": [
+        "fold/unfold sections to expand in PDF",
+        "Can TeX produce an expanded TeX as an output format similar to PDF?",
+        "I'm using the standalone package. How can I get regular paragraph breaks?",
+        "Add \"paragraphs\" to Markdown help",
+        "Is there a tool that makes paragraphs into rectangles?"
+      ],
+      "hit": true,
+      "first_hit_rank": 1,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q46",
+      "query": "How to parse XML and count instances of a particular node attribute?",
+      "primary_id": 48362,
+      "expected_ids": [
+        48362,
+        52102
+      ],
+      "why_expected": "Stack Overflow, Python. Разбор XML и подсчёт атрибутов узла; ожидаемые — извлечь значения из XML и разобрать XML с атрибутами в Python (ElementTree).",
+      "neighbor_ids": [
+        95817,
+        52102,
+        81490,
+        65930,
+        10674
+      ],
+      "scores": [
+        0.6753,
+        0.6652,
+        0.647,
+        0.6187,
+        0.6168
+      ],
+      "neighbor_titles": [
+        "Parse XML to get node value in bash script?",
+        "How do I parse XML with attribute in python?",
+        "how to extract xml attributes values based on a condition using Xpath or/and C#",
+        "Simple XML - Dealing With Colons In Nodes",
+        "C#: LINQ to XML Show particular Node attribute values from XML file"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q47",
+      "query": "Sudo doesn't work on Aliases",
+      "primary_id": 17503,
+      "expected_ids": [
+        17503
+      ],
+      "why_expected": "Ask Ubuntu / Unix.SE. После sudo алиасы не раскрываются; решение — цепочка алиасов alias sudo='sudo ' (пробел в конце), о чём и вопрос цели «использовать два алиаса вместе».",
+      "neighbor_ids": [
+        47921,
+        62844,
+        38551,
+        74773,
+        3829
+      ],
+      "scores": [
+        0.9548,
+        0.8014,
+        0.7493,
+        0.7358,
+        0.7275
+      ],
+      "neighbor_titles": [
+        "Getting sudo to work for an alias",
+        "Why does alias in /etc/bash.bashrc not apply to sudo?",
+        "How can I `alias sudo !!`?",
+        "Sudo doesn't work",
+        "Alias doesn't work when I expect it to, works when I don't"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q48",
+      "query": "How to force the browser to reload cached CSS and JavaScript files",
+      "primary_id": 93043,
+      "expected_ids": [
+        65292,
+        91527,
+        93043
+      ],
+      "why_expected": "Stack Overflow. Заставить браузер перезагрузить закэшированные CSS и JS; ожидаемые — версионирование файлов, запрет кэширования JS, CSS не обновляется из-за кэша.",
+      "neighbor_ids": [
+        93514,
+        91527,
+        32033,
+        63773,
+        65292
+      ],
+      "scores": [
+        0.724,
+        0.7172,
+        0.7127,
+        0.7066,
+        0.7034
+      ],
+      "neighbor_titles": [
+        "How to cache JavaScript files in Internet Explorer?",
+        "Css not loading on chrome - cache issue",
+        "How can I force clients to refresh JavaScript files?",
+        "Disable of caching in browser",
+        "How to prevent caching of my Javascript file?"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": false
+    },
+    {
+      "query_id": "q49",
+      "query": "How do native speakers 'guess' the pronunciation of the letters in a word they see for the first time?",
+      "primary_id": 3307,
+      "expected_ids": [
+        3307
+      ],
+      "why_expected": "English Language Learners. Как носители угадывают произношение незнакомого слова; цель — как произносить новое слово как носитель.",
+      "neighbor_ids": [
+        61142,
+        3307,
+        90428,
+        12993,
+        1372
+      ],
+      "scores": [
+        0.6588,
+        0.6231,
+        0.5818,
+        0.5496,
+        0.5427
+      ],
+      "neighbor_titles": [
+        "How do I know how to pronounce a word?",
+        "How to pronounce a new word like an English native speaker?",
+        "Why is it spelt \"pronunciation\"?",
+        "Pronunciation of the English alphabet",
+        "Why do some Americans pronounce K and B after vowels sounds like G and P"
+      ],
+      "hit": true,
+      "first_hit_rank": 2,
+      "primary_hit": true
+    },
+    {
+      "query_id": "q50",
+      "query": "Create the interior of an external scan",
+      "primary_id": 65194,
+      "expected_ids": [
+        65194
+      ],
+      "why_expected": "Blender.SE. Отсканированная модель — это поверхность без толщины; чтобы получить «внутренность» (сплошное тело), нужно придать плоскости толщину (Solidify), как спрашивает цель.",
+      "neighbor_ids": [
+        32849,
+        44244,
+        51657,
+        12553,
+        45290
+      ],
+      "scores": [
+        0.4714,
+        0.4593,
+        0.4507,
+        0.4385,
+        0.4376
+      ],
+      "neighbor_titles": [
+        "Scanners cannot find a virus - are there alternative scanning technologies?",
+        "Interior Points Question",
+        "Arduino/IC Picture Scanner",
+        "How to create image of internal storage to attempt data recovery?",
+        "Scanning a pdf file"
+      ],
+      "hit": false,
+      "first_hit_rank": null,
+      "primary_hit": false
+    }
+  ]
+}

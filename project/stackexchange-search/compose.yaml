@@ -1,0 +1,24 @@
+services:
+  triton:
+    build: .
+    image: stackexchange-search-triton:25.08
+    ports:
+      - "127.0.0.1:8000:8000"  # HTTP
+      - "127.0.0.1:8001:8001"  # gRPC
+      - "127.0.0.1:8002:8002"  # метрики Prometheus
+    volumes:
+      - ./model_repository:/models:ro
+      # Готовый индекс подключается только для чтения; путь можно заменить
+      # переменной ARTIFACTS_DIR, например artifacts-proto для прототипа.
+      - ./${ARTIFACTS_DIR:-artifacts}:/artifacts:ro
+    shm_size: 256mb
+    command:
+      - tritonserver
+      - --model-repository=/models
+      - --disable-auto-complete-config
+      - --exit-on-error=true
+    healthcheck:
+      test: ["CMD", "curl", "--silent", "--fail", "http://localhost:8000/v2/models/faiss_search/ready"]
+      interval: 3s
+      timeout: 2s
+      retries: 60

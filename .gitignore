@@ -1,3 +1,6 @@
+# Reports
+homework/*/report.md
+
 .DS_Store
 *.pptx
 __pycache__/

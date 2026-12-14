@@ -1,0 +1,33 @@
+# Единственная модель в каталоге Triton: поиск пяти ближайших соседей в индексе FAISS.
+# Вход — эмбеддинг запроса (all-MiniLM-L6-v2, 384 координаты, единичная длина),
+# выход — пять ID каталога в порядке убывания косинусной близости.
+name: "faiss_search"
+backend: "python"
+max_batch_size: 0
+
+input [
+  {
+    name: "EMBEDDING"
+    data_type: TYPE_FP32
+    dims: [ 384 ]
+  }
+]
+
+output [
+  {
+    name: "NEIGHBOR_IDS"
+    data_type: TYPE_INT64
+    dims: [ 5 ]
+  },
+  {
+    # Косинусная близость к каждому соседу; клиент может её не запрашивать.
+    name: "SCORES"
+    data_type: TYPE_FP32
+    dims: [ 5 ]
+  }
+]
+
+instance_group [ { kind: KIND_CPU count: 1 } ]
+
+parameters { key: "index_path" value: { string_value: "/artifacts/index.faiss" } }
+parameters { key: "faiss_threads" value: { string_value: "4" } }
