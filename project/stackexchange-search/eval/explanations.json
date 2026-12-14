@@ -1,0 +1,355 @@
+{
+  "note": "Пояснения к ожидаемым ID из queries.json: почему каждый ожидаемый заголовок отвечает на запрос. Ожидаемые ID выбраны prepare_data.py до поиска; пояснения написаны вручную по текстам запроса и ожидаемых заголовков и на ответы сервиса не опираются.",
+  "explanations": {
+    "q01": {
+      "query": "How to download and install a .deb file",
+      "primary_id": 80116,
+      "primary_title": "How to install the any downloaded software packages via teminal",
+      "expected_count": 1,
+      "why": "Ubuntu (Ask Ubuntu). Оба вопроса о том, как установить скачанный пакет: .deb — это и есть «downloaded software package», цель спрашивает то же через терминал (dpkg -i / apt install ./file.deb)."
+    },
+    "q02": {
+      "query": "How do I find the MGF for this function? Completely lost...",
+      "primary_id": 93381,
+      "primary_title": "What is the moment generating function of the Laplace distribution?",
+      "expected_count": 1,
+      "why": "Математика. Автор запроса не может найти производящую функцию моментов (MGF) для своей плотности; функция из вопроса — плотность распределения Лапласа, цель — ровно MGF распределения Лапласа."
+    },
+    "q03": {
+      "query": "How to POST API URL with parameters to Instagram API",
+      "primary_id": 97724,
+      "primary_title": "Sending an HTTP POST request on iOS",
+      "expected_count": 1,
+      "why": "Stack Overflow, iOS. Запрос — как отправить POST с параметрами к Instagram API; это частный случай общей задачи цели: отправить HTTP POST из iOS-приложения (NSURLRequest/URLSession)."
+    },
+    "q04": {
+      "query": "How to write y i = β 0 + β 1 x i + β 2 x 2 i + e i in Latex code?",
+      "primary_id": 27677,
+      "primary_title": "What are good learning resources for a LaTeX beginner?",
+      "expected_count": 1,
+      "why": "TeX.SE. Автор не знает, как набрать формулу регрессии с индексами и греческими буквами; вопрос закрыт как дубликат вводного: где учить основы LaTeX (математический режим, _ и ^, \\beta)."
+    },
+    "q05": {
+      "query": "How many stickers do I need to complete my FIFA Panini album?",
+      "primary_id": 49972,
+      "primary_title": "How many times I need to draw k items from a list of n items to get a probability P that each item is selected at least once?",
+      "expected_count": 2,
+      "why": "Математика. Сколько наклеек нужно купить, чтобы собрать альбом Panini, — классическая задача о собирателе купонов; оба ожидаемых заголовка формулируют её же: сколько раз тянуть из n предметов, чтобы каждый выпал хотя бы раз (вероятность собрать полный набор карточек)."
+    },
+    "q06": {
+      "query": "Why are surds put on the numerator in the final answer when it is a fraction.",
+      "primary_id": 44492,
+      "primary_title": "Why rationalize the denominator?",
+      "expected_count": 1,
+      "why": "Математика. «Surds on the numerator» — это и есть избавление от иррациональности в знаменателе; цель спрашивает ровно «зачем рационализировать знаменатель»."
+    },
+    "q07": {
+      "query": "Adding draft questions in one's account",
+      "primary_id": 95502,
+      "primary_title": "Better drafts feature for questions",
+      "expected_count": 1,
+      "why": "Meta Stack Exchange. Оба — запрос функции: сохранять черновики вопросов в аккаунте. Цель — общий feature request про улучшение черновиков, запрос — его частный случай."
+    },
+    "q08": {
+      "query": "Compound subject and verb agreement",
+      "primary_id": 5160,
+      "primary_title": "Singular or plural verb form where subject includes a \"parenthetical\" element",
+      "expected_count": 1,
+      "why": "English.SE. Согласование глагола с составным подлежащим; цель разбирает то же: единственное или множественное число глагола, если в подлежащем есть вставной элемент (with/as well as)."
+    },
+    "q09": {
+      "query": "How to add caption to a top-and-bottom wrapped image?",
+      "primary_id": 72010,
+      "primary_title": "Inserting image in a two column word page",
+      "expected_count": 1,
+      "why": "Super User, Microsoft Word. Обтекание «сверху и снизу» и подпись к картинке в документе; цель — как вставить изображение в двухколоночную страницу Word, ответ тот же (обтекание и надпись/caption)."
+    },
+    "q10": {
+      "query": "How can I to save Apps state after it is garbage collected?",
+      "primary_id": 24958,
+      "primary_title": "How to save an activity state using save instance state?",
+      "expected_count": 1,
+      "why": "Stack Overflow, Android. Сохранить состояние приложения, когда система уничтожает Activity, — канонический вопрос про onSaveInstanceState; цель — именно он."
+    },
+    "q11": {
+      "query": "What is a non-manifold vertex?",
+      "primary_id": 4876,
+      "primary_title": "What is non-manifold geometry?",
+      "expected_count": 1,
+      "why": "Blender.SE. Что такое non-manifold вершина — частный случай вопроса цели о non-manifold геометрии вообще."
+    },
+    "q12": {
+      "query": "Installing Broadcom Wireless Drivers",
+      "primary_id": 446,
+      "primary_title": "wifi adapter not found(acer aspire 570G)",
+      "expected_count": 84,
+      "why": "Ask Ubuntu. Установка драйвера Broadcom Wi-Fi; все 84 ожидаемых заголовка закрыты как дубликаты одного канонического вопроса о Broadcom (адаптер не найден, BCM4306/43142, нет Wi-Fi на конкретном ноутбуке). Основная цель — Wi-Fi адаптер не найден на Acer Aspire с чипом Broadcom."
+    },
+    "q13": {
+      "query": "Is there a list of Open Source tool alternatives for ArcGIS tools?",
+      "primary_id": 26921,
+      "primary_title": "What are the FOSS equivalents to these ArcGIS products?",
+      "expected_count": 1,
+      "why": "GIS.SE. Оба вопроса — список свободных (open source / FOSS) аналогов продуктов ArcGIS."
+    },
+    "q14": {
+      "query": "How do threads work in Python, and what are common Python-threading specific pitfalls?",
+      "primary_id": 12677,
+      "primary_title": "Is \"Python only run one thread in parallel\" true?",
+      "expected_count": 1,
+      "why": "Stack Overflow, Python. Как работают потоки и какие у них подводные камни — главный подводный камень GIL; цель спрашивает, правда ли, что Python выполняет только один поток параллельно (GIL)."
+    },
+    "q15": {
+      "query": "Should the noun after \"any\" be singular or plural?",
+      "primary_id": 18830,
+      "primary_title": "When ANY is modified by a prepositional phrase that is plural, is the verb singular or plural?",
+      "expected_count": 2,
+      "why": "English.SE. Единственное или множественное число после «any»; ожидаемые заголовки спрашивают то же — «any» с единственным или множественным числом, в т. ч. с предложной группой во множественном числе."
+    },
+    "q16": {
+      "query": "Paper white and mirror not why?",
+      "primary_id": 70360,
+      "primary_title": "What is the difference between a white object and a mirror?",
+      "expected_count": 1,
+      "why": "Physics.SE. Запрос (с ошибками) — почему белая бумага не отражает как зеркало; цель — разница между белым предметом и зеркалом (диффузное и зеркальное отражение)."
+    },
+    "q17": {
+      "query": "grouping tables and horizontally showing?",
+      "primary_id": 56198,
+      "primary_title": "How can I have two tables side by side?",
+      "expected_count": 1,
+      "why": "TeX.SE. Сгруппировать таблицы и показать их по горизонтали — то же, что поставить две таблицы рядом (minipage/subfigure), как спрашивает цель."
+    },
+    "q18": {
+      "query": "Add new versions (copies) of Javascript objects to Array with different values?",
+      "primary_id": 88160,
+      "primary_title": "What is the most efficient way to deep clone an object in JavaScript?",
+      "expected_count": 1,
+      "why": "Stack Overflow, JavaScript. Добавлять в массив копии объекта с разными значениями не получается, потому что копируется ссылка; нужен глубокий клон — канонический вопрос цели."
+    },
+    "q19": {
+      "query": "Is $[0,1]$ a countable disjoint union of closed sets?",
+      "primary_id": 76524,
+      "primary_title": "Why can't a closed interval on R be written as the disjoint union of countably infinite many closed intervals?",
+      "expected_count": 1,
+      "why": "Математика. Можно ли представить [0,1] как счётное дизъюнктное объединение замкнутых множеств; цель — почему отрезок нельзя разбить на счётное число непересекающихся замкнутых отрезков (теорема Серпинского)."
+    },
+    "q20": {
+      "query": "Native Youtube app suddenly stopped working on iPad 1",
+      "primary_id": 99948,
+      "primary_title": "YouTube app on iPad 1 stopped working again (Error : App is out dated)",
+      "expected_count": 1,
+      "why": "Ask Different (Apple). Одна и та же проблема: приложение YouTube на iPad 1 перестало работать (устаревшее приложение после обновления API)."
+    },
+    "q21": {
+      "query": "Bug in Mathematica TeXForm generating \\left\\left",
+      "primary_id": 6507,
+      "primary_title": "TeXForm of Abs[a^n] is not valid TeX, known error?",
+      "expected_count": 1,
+      "why": "Mathematica.SE. TeXForm порождает некорректный TeX (\\left\\left) — та же известная ошибка, что в цели: TeXForm от Abs[a^n] даёт невалидный TeX."
+    },
+    "q22": {
+      "query": "\\includegraphics PDF, color problem",
+      "primary_id": 40760,
+      "primary_title": "Stop printing non-bold text in bold from PDF file",
+      "expected_count": 1,
+      "why": "TeX.SE. После вставки PDF через \\includegraphics меняется отрисовка (цвет, обычный текст выглядит жирным); цель описывает тот же эффект: вставленный PDF меняет отрисовку текста на странице."
+    },
+    "q23": {
+      "query": "Center of a free product",
+      "primary_id": 25347,
+      "primary_title": "center of free product of groups",
+      "expected_count": 1,
+      "why": "Математика. Одинаковый вопрос: центр свободного произведения групп."
+    },
+    "q24": {
+      "query": "Exam question: Showing $z = \\left(\\frac{1 +z}{\\left|1 + z\\right|} \\right)^2$ for $z\\in\\mathbb{C}$ and $\\left| z \\right| = 1$",
+      "primary_id": 83952,
+      "primary_title": "Suppose $z \\neq -1$ is a complex number of norm 1. Prove that $(\\frac{1+z}{|1+z|})^2 =z $",
+      "expected_count": 1,
+      "why": "Математика. Одна и та же задача: для комплексного z с |z| = 1, z ≠ −1 доказать, что ((1+z)/|1+z|)^2 = z."
+    },
+    "q25": {
+      "query": "C++ template undefined reference in header file",
+      "primary_id": 59430,
+      "primary_title": "Why can templates only be implemented in the header file?",
+      "expected_count": 1,
+      "why": "Stack Overflow, C++. Ошибка «undefined reference» у шаблона, определённого в .cpp, — следствие правила из цели: шаблоны нужно реализовывать в заголовочном файле."
+    },
+    "q26": {
+      "query": "Does java define string as null terminated?",
+      "primary_id": 24176,
+      "primary_title": "how string terminates in java?",
+      "expected_count": 1,
+      "why": "Stack Overflow, Java. Оба спрашивают, завершается ли String в Java нулевым символом, как в C."
+    },
+    "q27": {
+      "query": "Are there wavefunctions that don't get more localized as we go backwards in time?",
+      "primary_id": 22480,
+      "primary_title": "Is it possible for $\\Delta x$ ($\\sigma_x$) of any free particle wave packet to be decreasing at any time?",
+      "expected_count": 1,
+      "why": "Physics.SE. Может ли волновой пакет свободной частицы сужаться (становиться локализованнее при обратном ходе времени); цель — может ли Δx свободного волнового пакета убывать в какой-то момент."
+    },
+    "q28": {
+      "query": "Random printing order for System.out & System.err calls",
+      "primary_id": 5569,
+      "primary_title": "System.out.println and System.err.println out of order",
+      "expected_count": 1,
+      "why": "Stack Overflow, Java. Почему вывод System.out и System.err перемешивается — та же проблема, что в цели (разные потоки и буферизация)."
+    },
+    "q29": {
+      "query": "Very slow boot up Ubuntu 18.04",
+      "primary_id": 91849,
+      "primary_title": "What are the dev-loop services that started on boot?",
+      "expected_count": 1,
+      "why": "Ask Ubuntu. Медленная загрузка Ubuntu 18.04; цель — что за сервисы dev-loop запускаются при загрузке: это loop-устройства snap-пакетов, известная причина медленной загрузки 18.04."
+    },
+    "q30": {
+      "query": "Loading bar in Backbone",
+      "primary_id": 46629,
+      "primary_title": "Loading message with Backfire and Backbone",
+      "expected_count": 1,
+      "why": "Stack Overflow, Backbone.js. Индикатор загрузки в Backbone; цель — сообщение о загрузке в Backbone (с Backfire): показать индикатор, пока коллекция загружает данные."
+    },
+    "q31": {
+      "query": "How many elements does the ring $ℤ[X]/(X^2-3,2X-4)$ have? Describe the structure of this ring.",
+      "primary_id": 79073,
+      "primary_title": "Identify $\\mathbb{Z}[x]/(x^2-3,2x+4)$.",
+      "expected_count": 1,
+      "why": "Математика. Описать фактор-кольцо Z[x]/(x²−3, 2x∓4); вопросы отличаются знаком у 2x±4, но это одна и та же задача и один метод: в обоих случаях из соотношений следует 2 = 0, и кольцо равно F₂[x]/(x²+1) — 4 элемента."
+    },
+    "q32": {
+      "query": "What are the technical challenges to store electricity from lightning strikes?",
+      "primary_id": 98278,
+      "primary_title": "What kind of capacitor could build up, and maintain a charge acquired from lightning?",
+      "expected_count": 1,
+      "why": "Physics/Electrical Engineering. Оба про то, как запасти энергию молнии: технические проблемы и какой конденсатор смог бы её принять и удержать."
+    },
+    "q33": {
+      "query": "How do I sort a dictionary by value?",
+      "primary_id": 91623,
+      "primary_title": "Regarding arranging or sorting a dictionary in ascending order using python",
+      "expected_count": 9,
+      "why": "Stack Overflow, Python. Сортировка словаря по значению — канонический вопрос, к которому закрыты все 9 ожидаемых (сортировка dict, dict_items по значению, список словарей по ключу)."
+    },
+    "q34": {
+      "query": "PHP Session with an Incomplete Object",
+      "primary_id": 49568,
+      "primary_title": "serialize() and $_SESSION",
+      "expected_count": 1,
+      "why": "Stack Overflow, PHP. Объект в сессии превращается в __PHP_Incomplete_Class, потому что при unserialize класс ещё не загружен; цель — про serialize() и $_SESSION, тот же механизм."
+    },
+    "q35": {
+      "query": "Duplicated footnotes in long figure caption",
+      "primary_id": 94212,
+      "primary_title": "Using \\footnote in a figure's \\caption",
+      "expected_count": 1,
+      "why": "TeX.SE. Сноска в длинной подписи к рисунку дублируется (подпись попадает и в список иллюстраций); цель — как правильно использовать \\footnote в \\caption."
+    },
+    "q36": {
+      "query": "How do I free up more space in /boot?",
+      "primary_id": 29018,
+      "primary_title": "Low space on /boot",
+      "expected_count": 14,
+      "why": "Ask Ubuntu. Раздел /boot переполнен старыми ядрами; все 14 ожидаемых — дубликаты одного канонического вопроса (мало места в /boot, как очистить)."
+    },
+    "q37": {
+      "query": "How to install Ubuntu on VirtualBox?",
+      "primary_id": 55756,
+      "primary_title": "Ubuntu on VirtualBox on Windows 8.1",
+      "expected_count": 2,
+      "why": "Ask Ubuntu. Как установить Ubuntu в VirtualBox; цель — Ubuntu в VirtualBox на Windows 8.1, второй ожидаемый — какую версию образа (32/64 бит) выбрать для такой установки."
+    },
+    "q38": {
+      "query": "Did Mirri Maz Duur deliberately mistreat Drogo's wound?",
+      "primary_id": 69733,
+      "primary_title": "In the novel, did Mirri Maz Duur intentionally harm Khal Drogo and his unborn son?",
+      "expected_count": 1,
+      "why": "SciFi.SE / Movies, «Песнь льда и пламени». Оба спрашивают, намеренно ли Мирри Маз Дуур навредила Кхалу Дрого (через рану)."
+    },
+    "q39": {
+      "query": "Does the universe have a center?",
+      "primary_id": 61273,
+      "primary_title": "How is it possible for you to be at the centre of the universe wherever you are?",
+      "expected_count": 3,
+      "why": "Physics.SE. Есть ли у Вселенной центр; ожидаемые — почему каждый наблюдатель оказывается «в центре» и произошёл ли Большой взрыв в одной точке — тот же вопрос с разных сторон."
+    },
+    "q40": {
+      "query": "Is Site Traffic Data Gone for Good After Fixing Previous Bug?",
+      "primary_id": 44233,
+      "primary_title": "What's happened to the site statistics on Stack Overflow?",
+      "expected_count": 1,
+      "why": "Meta Stack Overflow. Пропали данные о посещаемости сайта после исправления бага; цель — что случилось со статистикой сайта Stack Overflow."
+    },
+    "q41": {
+      "query": "Can Gandalf really turn Sam into 'something unnatural'",
+      "primary_id": 79670,
+      "primary_title": "What are Gandalf's powers?",
+      "expected_count": 1,
+      "why": "SciFi.SE, Толкин. Может ли Гэндальф действительно превратить Сэма во «что-то неестественное» — частный вопрос о том, какими силами обладает Гэндальф."
+    },
+    "q42": {
+      "query": "How do I return the response from an asynchronous call?",
+      "primary_id": 4328,
+      "primary_title": "javascript function returning undefined",
+      "expected_count": 57,
+      "why": "Stack Overflow, JavaScript. Канонический вопрос про возврат результата асинхронного вызова; все 57 ожидаемых закрыты к нему (функция возвращает undefined, данные AJAX недоступны снаружи callback)."
+    },
+    "q43": {
+      "query": "Should I get the Dungeon Master's Guide, the Player's Handbook, or the Monster Manual?",
+      "primary_id": 74205,
+      "primary_title": "What do I need to run a D&D 5E campaign?",
+      "expected_count": 1,
+      "why": "RPG.SE. Какую книгу D&D 5e купить первой; цель — что нужно, чтобы вести кампанию D&D 5e (какие из основных книг)."
+    },
+    "q44": {
+      "query": "Move Minecraft world from one PS4 to another",
+      "primary_id": 67184,
+      "primary_title": "Move minecraft world from ps4",
+      "expected_count": 1,
+      "why": "Arqade (Gaming). Одинаковый вопрос: перенести мир Minecraft с одной PS4 на другую."
+    },
+    "q45": {
+      "query": "Expandable/collapsible paragraphs in the compiled PDF file",
+      "primary_id": 13191,
+      "primary_title": "fold/unfold sections to expand in PDF",
+      "expected_count": 1,
+      "why": "TeX.SE. Сворачиваемые/разворачиваемые абзацы в итоговом PDF — то же, что fold/unfold разделов в PDF в цели."
+    },
+    "q46": {
+      "query": "How to parse XML and count instances of a particular node attribute?",
+      "primary_id": 48362,
+      "primary_title": "Python: Extract values from XML file",
+      "expected_count": 2,
+      "why": "Stack Overflow, Python. Разбор XML и подсчёт атрибутов узла; ожидаемые — извлечь значения из XML и разобрать XML с атрибутами в Python (ElementTree)."
+    },
+    "q47": {
+      "query": "Sudo doesn't work on Aliases",
+      "primary_id": 17503,
+      "primary_title": "Using two alias together",
+      "expected_count": 1,
+      "why": "Ask Ubuntu / Unix.SE. После sudo алиасы не раскрываются; решение — цепочка алиасов alias sudo='sudo ' (пробел в конце), о чём и вопрос цели «использовать два алиаса вместе»."
+    },
+    "q48": {
+      "query": "How to force the browser to reload cached CSS and JavaScript files",
+      "primary_id": 93043,
+      "primary_title": "JavaScript and CSS versioning",
+      "expected_count": 3,
+      "why": "Stack Overflow. Заставить браузер перезагрузить закэшированные CSS и JS; ожидаемые — версионирование файлов, запрет кэширования JS, CSS не обновляется из-за кэша."
+    },
+    "q49": {
+      "query": "How do native speakers 'guess' the pronunciation of the letters in a word they see for the first time?",
+      "primary_id": 3307,
+      "primary_title": "How to pronounce a new word like an English native speaker?",
+      "expected_count": 1,
+      "why": "English Language Learners. Как носители угадывают произношение незнакомого слова; цель — как произносить новое слово как носитель."
+    },
+    "q50": {
+      "query": "Create the interior of an external scan",
+      "primary_id": 65194,
+      "primary_title": "How do I make a plane have thickness?",
+      "expected_count": 1,
+      "why": "Blender.SE. Отсканированная модель — это поверхность без толщины; чтобы получить «внутренность» (сплошное тело), нужно придать плоскости толщину (Solidify), как спрашивает цель."
+    }
+  }
+}
