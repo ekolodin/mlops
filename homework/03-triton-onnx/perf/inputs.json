@@ -1,0 +1,10 @@
+{
+  "data": [
+    {
+      "TEXT": {
+        "content": ["Triton Inference Server turns a text into a 384-dimensional sentence embedding."],
+        "shape": [1]
+      }
+    }
+  ]
+}

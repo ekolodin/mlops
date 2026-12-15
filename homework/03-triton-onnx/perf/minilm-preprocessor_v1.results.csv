@@ -1,0 +1,3 @@
+Concurrency,Inferences/Second,Client Send,Network+Server Send/Recv,Server Queue,Server Compute Input,Server Compute Infer,Server Compute Output,Client Recv
+1,117.129,0,2,99,38,650,153,0
+4,140.669,0,2,112,43,734,119,0

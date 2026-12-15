@@ -1,0 +1,5 @@
+# Веса, ONNX и артефакты токенизатора создаёт export.py
+model_repository/minilm-encoder/1/
+model_repository/minilm-preprocessor/1/tokenizer/
+__pycache__/
+.venv/
