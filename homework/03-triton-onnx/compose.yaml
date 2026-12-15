@@ -1,0 +1,29 @@
+services:
+  triton:
+    build: .
+
+    command:
+      - tritonserver
+      - --model-repository=/models
+
+    volumes:
+      - ./model_repository:/models:ro
+
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:8001:8001"
+      - "127.0.0.1:8002:8002"
+
+  perf-analyzer:
+    image: nvcr.io/nvidia/tritonserver:25.08-py3-sdk
+
+    profiles:
+      - benchmark
+
+    volumes:
+      - ./report:/results
+
+    working_dir: /results
+
+    entrypoint:
+      - perf_analyzer
