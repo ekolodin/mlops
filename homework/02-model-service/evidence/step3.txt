@@ -1,0 +1,32 @@
+eb58e194008ee7ace7e07363a9f28031f3dc06ebfa1f28f30c9badd2ffcaa0a6
+5d39a25470c3537b6db00b06ea8b170f5e64a577825eeca9760a9cd354aa02cd
+{"ready":true,"model_version":"smolvlm-256m-7e3e67edbbed-caption-v1"}
+gRPC ready model_version=smolvlm-256m-7e3e67edbbed-caption-v1
+Resolved 50 packages in 14ms
+Audited 47 packages in 1ms
+cats-default: In this image we can see two cats on the couch.
+bee-24: In this image there are flowers and plants.
+candy-24: In this image we can see a hand with some objects on it.
+cats-one-token: In
+OK: 4 captions × Python/HTTP/gRPC; 6 shared invalid inputs + invalid HTTP base64
+HTTP broken CRC PNG -> 422
+HTTP non-ASCII base64 -> 422
+Resolved 50 packages in 7ms
+Audited 47 packages in 2ms
+gRPC broken CRC PNG -> StatusCode.INVALID_ARGUMENT
+--- read-only probe
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system: '/models/write-probe'
+--- shared log
+grpc request_id=84dce2b8185849bf8b423ae9115141f6
+{"time": 1797373458.15677, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "84dce2b8185849bf8b423ae9115141f6", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+--- replace containers
+hw2-http
+hw2-grpc
+ae08fc2d930a2373c3c801aa38952abe56bc92e273eb641bf99bfe8fe02dcee5
+{"time": 1797373458.15677, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "84dce2b8185849bf8b423ae9115141f6", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+hw2-http
+--- no weights
+FileNotFoundError: Model files missing in /models
+
+ERROR:    Application startup failed. Exiting.
