@@ -1,0 +1,30 @@
+services:
+  triton:
+    build: .
+    image: hw03-triton:25.08
+    ports:
+      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:8002:8002"
+    volumes:
+      - ./model_repository:/models:ro
+    shm_size: 1gb
+    command:
+      - tritonserver
+      - --model-repository=/models
+      - --disable-auto-complete-config
+    healthcheck:
+      test: ["CMD", "curl", "--silent", "--fail", "http://localhost:8000/v2/models/minilm-ensemble/ready"]
+      interval: 3s
+      timeout: 2s
+      retries: 60
+
+  perf:
+    image: nvcr.io/nvidia/tritonserver:25.08-py3-sdk
+    profiles: ["perf"]
+    depends_on:
+      triton:
+        condition: service_healthy
+    working_dir: /work
+    volumes:
+      - ./perf:/work
+    entrypoint: ["perf_analyzer"]
