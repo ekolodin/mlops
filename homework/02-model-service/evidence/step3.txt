@@ -1,106 +1,32 @@
-+ cd /workspace/mlops_hw/hw2/starter/
-+ docker rm -f hw2-http hw2-grpc
-+ docker volume rm hw2-logs
-+ docker volume create hw2-logs
-hw2-logs
-+ RUN_HTTP
-+ docker run -d --name hw2-http --network hw2-network -p 127.0.0.1:8000:8000 --mount type=bind,source=/workspace/mlops_hw/hw2/starter/../assets,target=/models,readonly --mount type=volume,source=hw2-logs,target=/logs hw2:model http
-b9b9393b4fcbec192dd3ab12c0d4a153fa23e550a9c26b1cb6ab5e3b2af921b5
-+ docker run -d --name hw2-grpc --network hw2-network -p 127.0.0.1:50051:50051 --mount type=bind,source=/workspace/mlops_hw/hw2/starter/../assets,target=/models,readonly --mount type=volume,source=hw2-logs,target=/logs hw2:model grpc
-ad5334df7db4c4971744000ad24cbc1ab5bb4881b782232a843dba5ffc4d79b0
-++ seq 1 60
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-+ sleep 2
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-+ sleep 2
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-+ sleep 2
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-{"ready":true,"model_version":"smolvlm-256m-7e3e67edbbed-caption-v1"}+ break
-+ echo
-
-++ seq 1 30
-+ for i in $(seq 1 30)
-+ docker logs hw2-grpc
-+ grep -q 'gRPC ready'
-+ break
-+ docker logs hw2-grpc
+eb58e194008ee7ace7e07363a9f28031f3dc06ebfa1f28f30c9badd2ffcaa0a6
+5d39a25470c3537b6db00b06ea8b170f5e64a577825eeca9760a9cd354aa02cd
+{"ready":true,"model_version":"smolvlm-256m-7e3e67edbbed-caption-v1"}
 gRPC ready model_version=smolvlm-256m-7e3e67edbbed-caption-v1
-+ bash run_tools.sh python check.py --http http://hw2-http:8000 --grpc hw2-grpc:50051 --report state/responses.json
-+ tail -15
-Resolved 50 packages in 3ms
-Audited 47 packages in 0.55ms
+Resolved 50 packages in 14ms
+Audited 47 packages in 1ms
 cats-default: In this image we can see two cats on the couch.
 bee-24: In this image there are flowers and plants.
 candy-24: In this image we can see a hand with some objects on it.
 cats-one-token: In
 OK: 4 captions × Python/HTTP/gRPC; 6 shared invalid inputs + invalid HTTP base64
-+ echo '--- live probes: broken PNG CRC / non-ASCII base64 (expect 422 / INVALID_ARGUMENT, not 500 / UNKNOWN)'
---- live probes: broken PNG CRC / non-ASCII base64 (expect 422 / INVALID_ARGUMENT, not 500 / UNKNOWN)
-+ python3 -
 HTTP broken CRC PNG -> 422
 HTTP non-ASCII base64 -> 422
-+ bash run_tools.sh python -
-+ grep -v '^Resolved\|^Audited\|Warning\|import TestClient\|from starlette'
+Resolved 50 packages in 7ms
+Audited 47 packages in 2ms
 gRPC broken CRC PNG -> StatusCode.INVALID_ARGUMENT
-+ echo '--- read-only probe'
 --- read-only probe
-+ docker exec hw2-http python -c 'from pathlib import Path; Path("/models/write-probe").write_text("x")'
-+ tail -2
            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OSError: [Errno 30] Read-only file system: '/models/write-probe'
-+ echo '--- shared log'
 --- shared log
-++ python3 -c 'import json;d=json.load(open("state/responses.json"));
-def walk(o):
-    if isinstance(o,dict):
-        if o.get("protocol")=="grpc" and "request_id" in o: yield o["request_id"]
-        for v in o.values(): yield from walk(v)
-    elif isinstance(o,list):
-        for v in o: yield from walk(v)
-print(next(walk(d)))'
-+ RID=0a8c3adb64d04197a197c99fb861ec60
-+ echo 'grpc request_id=0a8c3adb64d04197a197c99fb861ec60'
-grpc request_id=0a8c3adb64d04197a197c99fb861ec60
-+ docker exec hw2-http cat /logs/requests.jsonl
-+ grep 0a8c3adb64d04197a197c99fb861ec60
-{"time": 1797362269.7096431, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "0a8c3adb64d04197a197c99fb861ec60", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
-+ echo '--- replace containers'
+grpc request_id=84dce2b8185849bf8b423ae9115141f6
+{"time": 1797373458.15677, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "84dce2b8185849bf8b423ae9115141f6", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
 --- replace containers
-+ docker rm -f hw2-http hw2-grpc
 hw2-http
 hw2-grpc
-+ RUN_HTTP
-+ docker run -d --name hw2-http --network hw2-network -p 127.0.0.1:8000:8000 --mount type=bind,source=/workspace/mlops_hw/hw2/starter/../assets,target=/models,readonly --mount type=volume,source=hw2-logs,target=/logs hw2:model http
-f95d18bee5401564e8e457184258ad3516582104d081e110657a7aa72baeb485
-++ seq 1 60
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-+ sleep 2
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-+ sleep 2
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-+ sleep 2
-+ for i in $(seq 1 60)
-+ curl -sf http://127.0.0.1:8000/health
-+ break
-+ docker exec hw2-http cat /logs/requests.jsonl
-+ grep 0a8c3adb64d04197a197c99fb861ec60
-{"time": 1797362269.7096431, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "0a8c3adb64d04197a197c99fb861ec60", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
-+ docker rm -f hw2-http
+ae08fc2d930a2373c3c801aa38952abe56bc92e273eb641bf99bfe8fe02dcee5
+{"time": 1797373458.15677, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "84dce2b8185849bf8b423ae9115141f6", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
 hw2-http
-+ echo '--- no weights'
 --- no weights
-++ mktemp -d
-+ empty_dir=/tmp/tmp.iYR5SK87qJ
-+ docker run --rm --mount type=bind,source=/tmp/tmp.iYR5SK87qJ,target=/models,readonly hw2:model http
-+ tail -3
 FileNotFoundError: Model files missing in /models
 
 ERROR:    Application startup failed. Exiting.
