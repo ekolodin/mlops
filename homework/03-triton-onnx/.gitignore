@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.onnx
+*.onnx.data
+*.safetensors
+*.pt
+*.pth
+model_repository/preprocessing/1/tokenizer.json
+.cache/

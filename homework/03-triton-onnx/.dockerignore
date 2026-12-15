@@ -1,0 +1,8 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+*.onnx
+*.onnx.data
+model_repository/
+report/
