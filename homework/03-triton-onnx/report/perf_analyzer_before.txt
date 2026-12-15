@@ -1,0 +1,86 @@
+
+=================================
+== Triton Inference Server SDK ==
+=================================
+
+NVIDIA Release 25.08 (build 202022643)
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+ Successfully read data for 1 stream/streams with 1 step/steps.
+*** Measurement Settings ***
+  Batch size: 1
+  Service Kind: TRITON
+  Using "time_windows" mode for stabilization
+  Stabilizing using p95latency and throughput
+  Measurement window: 5000 msec
+  Latency limit: 0 msec
+  Concurrency limit: 4 concurrent requests
+  Using synchronous calls for inference
+
+Request concurrency: 1
+  Client: 
+    Request count: 2240
+    Throughput: 123.399 infer/sec
+    p50 latency: 7788 usec
+    p90 latency: 8373 usec
+    p95 latency: 9718 usec
+    p99 latency: 12497 usec
+    Avg HTTP time: 8043 usec (send/recv 69 usec + response wait 7974 usec)
+  Server: 
+    Inference count: 2240
+    Execution count: 2240
+    Successful request count: 2240
+    Avg request latency: 9040 usec (overhead 1028 usec + queue 62 usec + compute 7950 usec)
+
+  Composing models: 
+  encoder, version: 1
+      Inference count: 2240
+      Execution count: 2240
+      Successful request count: 2240
+      Avg request latency: 3423 usec (overhead 1351 usec + queue 35 usec + compute input 9 usec + compute infer 2013 usec + compute output 14 usec)
+  preprocess, version: 1
+      Inference count: 2240
+      Execution count: 2240
+      Successful request count: 2240
+      Avg request latency: 5941 usec (overhead 1 usec + queue 27 usec + compute input 24 usec + compute infer 5447 usec + compute output 441 usec)
+Request concurrency: 4
+  Client: 
+    Request count: 2782
+    Throughput: 153.622 infer/sec
+    p50 latency: 24572 usec
+    p90 latency: 32903 usec
+    p95 latency: 35144 usec
+    p99 latency: 39151 usec
+    Avg HTTP time: 25969 usec (send/recv 90 usec + response wait 25879 usec)
+  Server: 
+    Inference count: 2782
+    Execution count: 2782
+    Successful request count: 2782
+    Avg request latency: 26566 usec (overhead 1058 usec + queue 16663 usec + compute 8845 usec)
+
+  Composing models: 
+  encoder, version: 1
+      Inference count: 2782
+      Execution count: 2783
+      Successful request count: 2782
+      Avg request latency: 4195 usec (overhead 1225 usec + queue 479 usec + compute input 9 usec + compute infer 2463 usec + compute output 18 usec)
+  preprocess, version: 1
+      Inference count: 2783
+      Execution count: 2783
+      Successful request count: 2783
+      Avg request latency: 22539 usec (overhead 1 usec + queue 16184 usec + compute input 21 usec + compute infer 6036 usec + compute output 296 usec)
+Inferences/Second vs. Client p95 Batch Latency
+Concurrency: 1, throughput: 123.399 infer/sec, latency 9718 usec
+Concurrency: 4, throughput: 153.622 infer/sec, latency 35144 usec
