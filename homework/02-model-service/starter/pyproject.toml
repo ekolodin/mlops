@@ -21,3 +21,11 @@ explicit = true
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+extend-exclude = ["*_pb2.py", "*_pb2_grpc.py"]
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "ASYNC"]
+[tool.ruff.lint.isort]
+known-third-party = ["model", "service", "predict_pb2", "predict_pb2_grpc"]
