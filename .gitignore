@@ -1,10 +1,11 @@
 assets/model/
 assets/.download/
 .venv/
+venv/
 __pycache__/
 .pytest_cache/
+.idea/
 state/
 *_pb2.py
 *_pb2_grpc.py
 *.pyi
-.idea/

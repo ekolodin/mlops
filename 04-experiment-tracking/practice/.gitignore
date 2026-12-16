@@ -1,8 +1,0 @@
-.venv/
-__pycache__/
-.pytest_cache/
-state/
-mlruns/
-catboost_info/
-.tools/
-*.log
