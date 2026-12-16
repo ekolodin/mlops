@@ -23,3 +23,8 @@ data-rebuilt*/
 wheelhouse/
 .env
 .env.*
+assets/model/
+.idea/
+*_pb2.py
+*_pb2_grpc.py
+state/
