@@ -1,3 +1,0 @@
-I1215 19:30:05.304956 1 model_lifecycle.cc:849] "successfully loaded 'encoder'"
-I1215 19:30:05.458174 1 model_lifecycle.cc:849] "successfully loaded 'preprocess'"
-I1215 19:30:05.458504 1 model_lifecycle.cc:849] "successfully loaded 'ensemble'"

@@ -1,9 +1,0 @@
-services:
-  triton:
-    build: .
-    ports:
-      - "127.0.0.1:8000:8000"
-    volumes:
-      - ./model_repository:/models:ro
-    shm_size: 1gb
-    command: [tritonserver, --model-repository=/models, --disable-auto-complete-config]

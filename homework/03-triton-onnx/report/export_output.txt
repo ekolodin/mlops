@@ -1,5 +1,0 @@
-saved model_repository/encoder/1/model.onnx 309435 bytes
-ONNX inputs: [('PIXELS', ['batch', 3, 224, 224])]
-ONNX outputs: [('EMBEDDING', ['batch', 1024])]
-B=1: форма эмбеддинга (1, 1024), максимальная абсолютная ошибка: 1.17e-05
-B=4: форма эмбеддинга (4, 1024), максимальная абсолютная ошибка: 1.60e-05
