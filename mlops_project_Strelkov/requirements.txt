@@ -1,0 +1,6 @@
+faiss-cpu==1.10.0
+tokenizers==0.22.2
+safetensors==0.5.3
+numpy==1.26.4
+requests==2.32.5
+pytest==9.0.2

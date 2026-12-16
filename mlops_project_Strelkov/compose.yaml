@@ -1,0 +1,13 @@
+services:
+  triton:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./models:/models:ro
+      - ./data:/data:ro
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v2/models/search/ready')"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
