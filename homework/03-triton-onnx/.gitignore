@@ -1,0 +1,6 @@
+*.onnx
+*.onnx.data
+.venv/
+__pycache__/
+model_repository/**/1/model.onnx
+model_repository/**/1/model.onnx.data
