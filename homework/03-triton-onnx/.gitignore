@@ -1,0 +1,6 @@
+/.venv/
+/.artifacts/
+/model_repository/encoder/1/model.onnx*
+/model_repository/tokenize/1/tokenizer.json
+__pycache__/
+.DS_Store

@@ -1,0 +1,7 @@
+.git
+.venv
+.artifacts
+model_repository
+report
+__pycache__
+.DS_Store

@@ -1,0 +1,11 @@
+torch==2.15.0
+transformers==5.27.1
+huggingface-hub==2.7.0
+tokenizers==0.23.3
+numpy==2.5.5
+onnx==1.23.2
+onnxscript==0.7.2
+onnxruntime==1.31.1
+ultralytics-thop==2.2.5
+distro==1.9.0
+requests==2.34.2
