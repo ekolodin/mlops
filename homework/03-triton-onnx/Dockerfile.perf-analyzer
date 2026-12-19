@@ -1,0 +1,6 @@
+ARG PERF_ANALYZER_BASE_IMAGE=ghcr.io/nvidia/deepstream@sha256:9f4c1d3d31a553bb4bb8a11bd45b285dd8a66fcf29cdb25787fd4ceb04284706
+FROM ${PERF_ANALYZER_BASE_IMAGE}
+
+RUN python3 -m pip install --break-system-packages --no-cache-dir perf-analyzer==2.61.0
+
+ENTRYPOINT ["perf_analyzer"]

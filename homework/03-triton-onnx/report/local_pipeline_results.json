@@ -1,0 +1,18 @@
+{
+  "fixture": "fixtures\\sample.jpg",
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "output_shape": [
+    1,
+    1024
+  ],
+  "max_absolute_error": 8.58306884765625e-06,
+  "rtol": 0.001,
+  "atol": 0.0001,
+  "allclose": true,
+  "scope": "local preprocessing + PyTorch vs ONNX; Triton HTTP not exercised"
+}

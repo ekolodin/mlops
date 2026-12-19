@@ -1,0 +1,25 @@
+name: "image_embedding"
+platform: "ensemble"
+max_batch_size: 1
+input [
+  { name: "IMAGE_BYTES" data_type: TYPE_STRING dims: [ 1 ] }
+]
+output [
+  { name: "EMBEDDING" data_type: TYPE_FP32 dims: [ 1024 ] }
+]
+ensemble_scheduling {
+  step [
+    {
+      model_name: "preprocess"
+      model_version: -1
+      input_map { key: "IMAGE_BYTES" value: "IMAGE_BYTES" }
+      output_map { key: "PIXELS" value: "PIXELS" }
+    },
+    {
+      model_name: "mobilenet_onnx"
+      model_version: -1
+      input_map { key: "PIXELS" value: "PIXELS" }
+      output_map { key: "EMBEDDING" value: "EMBEDDING" }
+    }
+  ]
+}

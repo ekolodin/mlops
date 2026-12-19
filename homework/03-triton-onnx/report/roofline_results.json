@@ -1,0 +1,42 @@
+{
+  "thop_macs": 55515200,
+  "thop_flops_as_2_macs": 111030400,
+  "thop_parameters": 1505744,
+  "thop_executed_registered_module_calls": {
+    "AdaptiveAvgPool2d": 1,
+    "Conv2d": 53,
+    "ReLU": 14,
+    "Sequential": 7
+  },
+  "thop_unregistered_module_types": [
+    "BatchNormAct2d",
+    "ConvBnAct",
+    "DepthwiseSeparableConv",
+    "EmbeddingEncoder",
+    "Flatten",
+    "Hardsigmoid",
+    "Hardswish",
+    "Identity",
+    "InvertedResidual",
+    "Linear",
+    "MobileNetV3",
+    "SelectAdaptivePool2d",
+    "SqueezeExcite"
+  ],
+  "thop_scope_note": "Default THOP hooks are applied only to executed registered modules. Hardswish/Hardsigmoid, BatchNormAct2d wrappers and residual additions are not counted. The final classifier is bypassed by pre_logits=True.",
+  "manual_conv2d_layer_count": 53,
+  "manual_conv2d_types": {
+    "depthwise": 11,
+    "pointwise_1x1": 41,
+    "spatial_conv": 1
+  },
+  "representative_layer": "backbone.conv_head",
+  "roofline_ridge_point_fp32_flop_per_byte": 52.0,
+  "batch_sizes": [
+    4,
+    32,
+    128,
+    512
+  ],
+  "theoretical_only": true
+}
