@@ -1,0 +1,14 @@
+{
+  "data": [
+    {
+      "TEXT": {
+        "content": [
+          "Triton returns one normalized sentence embedding for this control text."
+        ],
+        "shape": [
+          1
+        ]
+      }
+    }
+  ]
+}

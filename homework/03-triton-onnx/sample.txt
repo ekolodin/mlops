@@ -1,0 +1,1 @@
+Triton returns one normalized sentence embedding for this control text.

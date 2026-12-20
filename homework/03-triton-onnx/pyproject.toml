@@ -1,0 +1,25 @@
+[project]
+name = "hw03-triton-onnx"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch==2.9.1",
+    "transformers==4.57.3",
+    "onnx==1.20.0",
+    "onnxscript==0.7.2",
+    "onnxruntime==1.23.2",
+    "thop==0.1.1.post2209072238",
+    "numpy==2.3.5",
+    "tritonclient[http]==2.60.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

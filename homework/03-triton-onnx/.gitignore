@@ -1,0 +1,5 @@
+model_repository/minilm-onnx/1/
+model_repository/minilm-tokenizer/1/tokenizer.json
+model_repository/minilm-tokenizer/1/.cache/
+__pycache__/
+.venv/
