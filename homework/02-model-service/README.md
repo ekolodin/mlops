@@ -4,6 +4,131 @@
 
 **Оценка — сдал / не сдал.**
 
+## Решение и проверка из чистого клона
+
+Нужны Docker с поддержкой Linux-контейнеров, Bash и свободные порты 8000 и 50051. Веса занимают около 518 МБ. Для первой сборки также понадобится место под образ и зависимости PyTorch. Из корня клона выполните в ветке `hw02` следующие команды.
+
+```bash
+cd homework/02-model-service/starter
+bash run_tools.sh python download_model.py
+bash run_tools.sh python -m grpc_tools.protoc -Iproto \
+  --python_out=. --grpc_python_out=. proto/predict.proto
+bash run_tools.sh pytest -q
+docker build -t hw2:model .
+docker volume create hw2-logs
+```
+
+`run_tools.sh` создаёт сеть `hw2-network`. Для тестов классы Protobuf генерируются в `starter/`, для сервиса — отдельно при сборке образа. Выполняйте остальные команды в том же терминале из `starter/`.
+
+```bash
+start_caption_service() {
+  docker run -d --name "hw2-$1" --network hw2-network \
+    -p "127.0.0.1:$2:$2" \
+    --mount "type=bind,source=$PWD/../assets,target=/models,readonly" \
+    --mount type=volume,source=hw2-logs,target=/logs \
+    hw2:model "$1"
+}
+start_caption_service http 8000
+start_caption_service grpc 50051
+curl -fsS --retry 30 --retry-all-errors --retry-delay 1 http://127.0.0.1:8000/health
+docker logs hw2-grpc
+```
+
+Дождитесь `ready: true` и строки `gRPC ready` в журнале gRPC. Затем запустите клиент.
+
+```bash
+bash run_tools.sh python check.py \
+  --http http://hw2-http:8000 --grpc hw2-grpc:50051 --report state/responses.json
+```
+
+HTTP передаёт изображение строкой Base64 в JSON. В gRPC поле `image` содержит байты файла. Оба обработчика передают исходные байты в `CaptionInput`. Если `max_new_tokens` пропущен, `HasField` в gRPC позволяет передать в модель `None` и получить лимит 24. Явный ноль не проходит проверку диапазона 1–48.
+
+### Проверка хранения данных
+
+Веса доступны обоим контейнерам через bind mount только для чтения. Первая команда должна завершиться ошибкой записи. Журнал хранится в общем именованном томе. Из отчёта выбирается ID первого gRPC-запроса, затем одна и та же запись читается из двух разных HTTP-контейнеров. Команды удаления относятся только к контейнерам, созданным выше.
+
+```bash
+docker exec hw2-http python -c 'from pathlib import Path; Path("/models/write-probe").write_text("x")'
+request_id=$(docker exec -i hw2-http python -c \
+  'import json, sys; print(next(r["request_id"] for r in json.load(sys.stdin) if r["protocol"] == "grpc"))' \
+  < state/responses.json)
+docker exec hw2-http grep -F "${request_id:?}" /logs/requests.jsonl
+docker rm -f hw2-http hw2-grpc
+start_caption_service http 8000
+docker exec hw2-http grep -F "${request_id:?}" /logs/requests.jsonl
+docker rm -f hw2-http
+```
+
+Для проверки запуска без весов подмените `/models` пустым временным каталогом в памяти. Сервис должен завершиться с ошибкой до приёма запросов.
+
+```bash
+docker run --rm --mount type=tmpfs,target=/models hw2:model http
+```
+
+### Дополнительные тесты
+
+В [test_image_contract.py](starter/tests/test_image_contract.py) проверены два случая.
+
+- `test_png_at_pixel_limit_preserves_bytes` проверяет PNG размером 1024 × 1024. Он ловит ошибку `>=` вместо `>` при сравнении с лимитом пикселей и изменение исходных байтов.
+- `test_valid_gif_is_rejected` создаёт корректный GIF. Он ловит ситуацию, когда сервис принимает любой формат, который может открыть Pillow, хотя контракт разрешает только JPEG и PNG.
+
+### Что проверено вручную и где использован ИИ
+
+До доработки решения я запускал тесты готовой части, отправлял HTTP-запросы через Swagger UI и вызывал `Predict` из Python. При отладке обнаружил две ошибки. В JSON попадало строковое представление Python `bytes` с префиксом `b`, а gRPC не мог сериализовать словарь как `PredictionResponse`. В рабочей версии клиент передаёт строку Base64, а обработчик gRPC создаёт сообщение Protobuf.
+
+ИИ помог с разбором ошибок, ревью и доработкой обработчиков, подготовил Dockerfile, дополнительные тесты и отчёт, запустил проверки в Docker.
+
+### Результаты проверки в Docker на Linux arm64
+
+Исходные тесты модели прошли отдельно (`9 passed in 14.36s`). Полный запуск `bash run_tools.sh pytest -q` дал одно предупреждение об использовании `httpx` в `TestClient` из Starlette.
+
+```text
+............................                                             [100%]
+=============================== warnings summary ===============================
+../../venv/lib/python3.13/site-packages/fastapi/testclient.py:1
+  /venv/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+28 passed, 1 warning in 17.48s
+```
+
+Оба контейнера загрузили одну версию модели. Вывод `/health` и журнала gRPC при старте приведён ниже.
+
+```text
+{"ready":true,"model_version":"smolvlm-256m-7e3e67edbbed-caption-v1"}
+gRPC ready model_version=smolvlm-256m-7e3e67edbbed-caption-v1
+```
+
+`check.py` подтвердил совпадение подписей, версии модели и хеша файла для каждого из четырёх запросов. Все восемь сетевых вызовов получили разные ID.
+
+```text
+cats-default: In this image we can see two cats on the couch.
+bee-24: In this image there are flowers and plants.
+candy-24: In this image we can see a hand with some objects on it.
+cats-one-token: In
+OK: 4 captions × Python/HTTP/gRPC; 6 shared invalid inputs + invalid HTTP base64
+```
+
+При попытке записи в `/models` и запуске с пустым каталогом соответственно получены следующие ошибки.
+
+```text
+OSError: [Errno 30] Read-only file system: '/models/write-probe'
+FileNotFoundError: Model files missing in /models
+ERROR:    Application startup failed. Exiting.
+```
+
+Том `hw2-logs` содержал восемь строк до и после замены. Запись gRPC из первого HTTP-контейнера `a25b82f5f986` совпала с записью из нового `c4f8504152e8`.
+
+```text
+Before (a25b82f5f986)
+{"time": 1797864120.5582647, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "18b4a5031f3e46b0b38587b773bd0eb2", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+After (c4f8504152e8)
+{"time": 1797864120.5582647, "protocol": "grpc", "max_new_tokens": 24, "caption": "In this image we can see two cats on the couch.", "model_version": "smolvlm-256m-7e3e67edbbed-caption-v1", "request_id": "18b4a5031f3e46b0b38587b773bd0eb2", "image_sha256": "03e3947df1ec190bbcc1f3cf47e56a5b60f9415be1ba072d1837d49380538b5c"}
+```
+
+## Исходное задание
+
 ## Зачем мы это делаем
 
 Пока модель вызывают из Python, клиенту нужны её веса и зависимости. Если модель работает в отдельном сервисе, клиенту достаточно отправить фотографию. В этой работе вы проверите, что при переходе от прямого вызова к сетевому запросу модель получает те же байты и выдаёт ту же подпись.
