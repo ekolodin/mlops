@@ -80,12 +80,14 @@ class ModelRunner:
         self.processor = AutoProcessor.from_pretrained(model_dir / "model", local_files_only=True)
         self.processor.image_processor.size = {"longest_edge": 512}
         self.processor.image_processor.do_image_splitting = False
+
         self.model = AutoModelForImageTextToText.from_pretrained(
             model_dir / "model",
             local_files_only=True,
             dtype=torch.float32,
             attn_implementation="eager",
         ).eval()
+
         content = [{"type": "image"}, {"type": "text", "text": PROMPT}]
         self.prompt = self.processor.apply_chat_template(
             [{"role": "user", "content": content}],
@@ -109,6 +111,8 @@ class ModelRunner:
         }
         if self.write_log:
             self._log_response(result, protocol, tokens)
+
+
         return result
 
     def _generate_caption(self, image_bytes, tokens):
